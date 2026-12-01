@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "report_id": "podpiski-avtoprodlenie-2026-10-08",
+  "report_type": "recurring_corpus",
+  "as_of": "2026-10-08",
+  "generated_at": "2026-10-08",
+  "data_revision": 1,
+  "methodology_version": "recurring-evidence-v1",
+  "verified_merchants": 1754,
+  "evidence_records": 4585,
+  "recurring": {
+    "true": 610,
+    "false": 23,
+    "unknown": 1121
+  },
+  "recurring_supported_merchants": 610,
+  "category_breakdown": [
+    {
+      "category": "Развлечения и подписки",
+      "merchants": 236,
+      "share_percent": 38.7
+    },
+    {
+      "category": "Финансовый сервис",
+      "merchants": 211,
+      "share_percent": 34.6
+    },
+    {
+      "category": "VPN и безопасность",
+      "merchants": 48,
+      "share_percent": 7.9
+    },
+    {
+      "category": "ИИ-сервис",
+      "merchants": 45,
+      "share_percent": 7.4
+    },
+    {
+      "category": "Знакомства",
+      "merchants": 24,
+      "share_percent": 3.9
+    },
+    {
+      "category": "Сервис",
+      "merchants": 17,
+      "share_percent": 2.8
+    },
+    {
+      "category": "Здоровье и фитнес",
+      "merchants": 13,
+      "share_percent": 2.1
+    },
+    {
+      "category": "Образование",
+      "merchants": 13,
+      "share_percent": 2.1
+    },
+    {
+      "category": "Онлайн-сервис",
+      "merchants": 3,
+      "share_percent": 0.5
+    }
+  ],
+  "required_disclaimer": "The recurring=true cohort contains only merchants with evidence explicitly supporting a subscription, autorenewal or another recurring-payment model. The corpus is not a representative sample of the entire market, and recurring=unknown means insufficient evidence rather than proof that recurring payments are absent."
+}

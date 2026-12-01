@@ -1,0 +1,232 @@
+{
+  "schema_version": 1,
+  "report_id": "spisaniya-sentyabr-2026",
+  "report_type": "monthly_interest",
+  "period_start": "2026-09-01",
+  "period_end": "2026-09-30",
+  "timezone": "Asia/Novosibirsk",
+  "generated_at": "2026-10-02",
+  "data_revision": 1,
+  "methodology_version": "monthly-organic-v1",
+  "eligible_event_definition": {
+    "event_name": "seo_merchant_view",
+    "traffic_sources": [
+      "yandex",
+      "google",
+      "other_search"
+    ],
+    "excluded_device_types": [
+      "bot"
+    ],
+    "metric_semantics": "pageview events, not unique users"
+  },
+  "totals": {
+    "eligible_organic_merchant_pageview_events": 10462,
+    "by_source": {
+      "yandex": 10454,
+      "other_search": 8,
+      "google": 0
+    }
+  },
+  "top_merchants": [
+    {
+      "slug": "xeko-ai",
+      "name": "XekoAI",
+      "events": 2577
+    },
+    {
+      "slug": "informhub",
+      "name": "InformHub",
+      "events": 716
+    },
+    {
+      "slug": "vsetrack",
+      "name": "VseTrack",
+      "events": 651
+    },
+    {
+      "slug": "orho-ai",
+      "name": "Orho AI",
+      "events": 400
+    },
+    {
+      "slug": "followpulse",
+      "name": "FollowPulse",
+      "events": 394
+    },
+    {
+      "slug": "ender-love",
+      "name": "Ender Love",
+      "events": 322
+    },
+    {
+      "slug": "svoi-chat",
+      "name": "Svoi Chat",
+      "events": 303
+    },
+    {
+      "slug": "faksa",
+      "name": "Faksa",
+      "events": 262
+    },
+    {
+      "slug": "kion",
+      "name": "KION",
+      "events": 256
+    },
+    {
+      "slug": "uznaisebia",
+      "name": "Узнай Себя",
+      "events": 255
+    },
+    {
+      "slug": "ryadyshkom",
+      "name": "Рядышком",
+      "events": 174
+    },
+    {
+      "slug": "batya-vpn",
+      "name": "Batya VPN",
+      "events": 152
+    },
+    {
+      "slug": "tutorplace",
+      "name": "TutorPlace",
+      "events": 122
+    },
+    {
+      "slug": "albomika",
+      "name": "Альбомика",
+      "events": 122
+    },
+    {
+      "slug": "followbox",
+      "name": "FollowBox",
+      "events": 122
+    },
+    {
+      "slug": "dr-web",
+      "name": "Dr.Web",
+      "events": 120
+    },
+    {
+      "slug": "picnetic",
+      "name": "Picnetic AI",
+      "events": 116
+    },
+    {
+      "slug": "neuroshot",
+      "name": "Neuroshot.RU",
+      "events": 115
+    },
+    {
+      "slug": "startomni",
+      "name": "STARTOMNI",
+      "events": 113
+    },
+    {
+      "slug": "alltrust",
+      "name": "AllTrust",
+      "events": 109
+    }
+  ],
+  "category_views": [
+    {
+      "category": "Развлечения и подписки",
+      "events": 4330,
+      "share_percent": 41.4
+    },
+    {
+      "category": "ИИ-сервис",
+      "events": 3911,
+      "share_percent": 37.4
+    },
+    {
+      "category": "VPN и безопасность",
+      "events": 812,
+      "share_percent": 7.8
+    },
+    {
+      "category": "Знакомства",
+      "events": 754,
+      "share_percent": 7.2
+    },
+    {
+      "category": "Образование",
+      "events": 323,
+      "share_percent": 3.1
+    },
+    {
+      "category": "Финансовый сервис",
+      "events": 146,
+      "share_percent": 1.4
+    },
+    {
+      "category": "Здоровье и фитнес",
+      "events": 132,
+      "share_percent": 1.3
+    },
+    {
+      "category": "Онлайн-сервис",
+      "events": 30,
+      "share_percent": 0.3
+    },
+    {
+      "category": "Сервис",
+      "events": 23,
+      "share_percent": 0.2
+    },
+    {
+      "category": "Путешествия и транспорт",
+      "events": 1,
+      "share_percent": 0
+    }
+  ],
+  "corpus_snapshot": {
+    "as_of": "2026-09-30",
+    "verified_merchants": 877,
+    "evidence_records": 2793,
+    "descriptor_enabled_merchants": 79,
+    "exact_descriptor_rules": 139,
+    "regex_descriptor_rules": 0,
+    "merchants_with_typical_amounts": 196,
+    "merchants_with_noncanonical_aliases": 675,
+    "recurring": {
+      "true": 528,
+      "false": 13,
+      "unknown": 336
+    },
+    "public_categories": {
+      "Финансовый сервис": 225,
+      "Развлечения и подписки": 178,
+      "Онлайн-сервис": 139,
+      "Сервис": 114,
+      "VPN и безопасность": 89,
+      "ИИ-сервис": 49,
+      "Образование": 29,
+      "Путешествия и транспорт": 24,
+      "Знакомства": 16,
+      "Здоровье и фитнес": 14
+    }
+  },
+  "typical_amount_reference": {
+    "as_of": "2026-09-30",
+    "merchants_with_typical_amounts": 196,
+    "documented_amount_values": 382,
+    "recommended_statistical_unit": "one merchant, median of its documented typical amounts",
+    "representative_amount_rub": {
+      "median": 2496,
+      "p25": 800,
+      "p75": 2500,
+      "p90": 2999,
+      "min": 1,
+      "max": 3496
+    },
+    "warning": "Source-backed typical amounts are orientation data, not observed user charges; corpus composition is dominated by some categories, especially loan-selection services."
+  },
+  "publication_thresholds": {
+    "named_merchant_min_events": 20,
+    "category_min_events": 50
+  },
+  "required_disclaimer": "Frequency reflects service-page views on WhatSpisali during the stated period. It does not represent complaints, actual charges, wrongdoing, customer count or market share and is affected by search visibility and WhatSpisali corpus coverage."
+}
