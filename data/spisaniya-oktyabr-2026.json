@@ -55,11 +55,6 @@
       "events": 1918
     },
     {
-      "slug": "sota-vpn",
-      "name": "Sota VPN",
-      "events": 1432
-    },
-    {
       "slug": "xeko-ai",
       "name": "XekoAI",
       "events": 1311
@@ -75,21 +70,6 @@
       "events": 998
     },
     {
-      "slug": "buba-vpn",
-      "name": "БУБА VPN",
-      "events": 993
-    },
-    {
-      "slug": "ghostvpn",
-      "name": "GhostVPN",
-      "events": 828
-    },
-    {
-      "slug": "chroma-vpn",
-      "name": "Chroma VPN",
-      "events": 813
-    },
-    {
       "slug": "ryadyshkom",
       "name": "Рядышком",
       "events": 766
@@ -98,11 +78,6 @@
       "slug": "lovepage",
       "name": "LovePage",
       "events": 731
-    },
-    {
-      "slug": "hirovpn",
-      "name": "HiroVPN",
-      "events": 722
     },
     {
       "slug": "orho-ai",
@@ -137,7 +112,7 @@
       "share_percent": 35.5
     },
     {
-      "category": "VPN и безопасность",
+      "category": "Безопасность и антивирусы",
       "events": 9666,
       "share_percent": 23.0
     },
@@ -201,7 +176,7 @@
       "Финансовый сервис": 249,
       "Развлечения и подписки": 245,
       "Сервис": 166,
-      "VPN и безопасность": 106,
+      "Безопасность и антивирусы": 106,
       "Путешествия и транспорт": 86,
       "ИИ-сервис": 73,
       "Образование": 57,

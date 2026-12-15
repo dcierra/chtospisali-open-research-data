@@ -45,11 +45,6 @@
       "events": 3309
     },
     {
-      "slug": "sota-vpn",
-      "name": "Sota VPN",
-      "events": 2071
-    },
-    {
       "slug": "tutorplace",
       "name": "TutorPlace",
       "events": 1698
@@ -70,26 +65,6 @@
       "events": 1538
     },
     {
-      "slug": "chroma-vpn",
-      "name": "Chroma VPN",
-      "events": 1434
-    },
-    {
-      "slug": "hirovpn",
-      "name": "HiroVPN",
-      "events": 1206
-    },
-    {
-      "slug": "ghostvpn",
-      "name": "GhostVPN",
-      "events": 1152
-    },
-    {
-      "slug": "batya-vpn",
-      "name": "Batya VPN",
-      "events": 1118
-    },
-    {
       "slug": "faksa",
       "name": "Faksa",
       "events": 1069
@@ -105,11 +80,6 @@
       "events": 1013
     },
     {
-      "slug": "tok-vpn",
-      "name": "TOK VPN",
-      "events": 893
-    },
-    {
       "slug": "tapgpt",
       "name": "TapGPT",
       "events": 785
@@ -118,11 +88,6 @@
       "slug": "pickme",
       "name": "Pickme",
       "events": 780
-    },
-    {
-      "slug": "shuka-vpn",
-      "name": "Щука VPN",
-      "events": 733
     },
     {
       "slug": "ender-love",
@@ -135,11 +100,6 @@
       "events": 671
     },
     {
-      "slug": "vpnus-vpn",
-      "name": "VPNUS VPN",
-      "events": 667
-    },
-    {
       "slug": "lovetracker",
       "name": "LoveTracker",
       "events": 603
@@ -148,26 +108,6 @@
       "slug": "shtrafoff-net",
       "name": "Shtrafoff.net",
       "events": 553
-    },
-    {
-      "slug": "quattro-vpn",
-      "name": "Quattro VPN",
-      "events": 547
-    },
-    {
-      "slug": "ultima-vpn",
-      "name": "Ultima VPN",
-      "events": 525
-    },
-    {
-      "slug": "pipl-vpn",
-      "name": "Pipl VPN",
-      "events": 508
-    },
-    {
-      "slug": "buba-vpn",
-      "name": "БУБА VPN",
-      "events": 502
     },
     {
       "slug": "vsetrack",
@@ -205,11 +145,6 @@
       "events": 310
     },
     {
-      "slug": "matrix-vpn",
-      "name": "Matrix VPN",
-      "events": 298
-    },
-    {
       "slug": "lovepage",
       "name": "LovePage",
       "events": 294
@@ -220,24 +155,9 @@
       "events": 278
     },
     {
-      "slug": "akenai-vpn",
-      "name": "Akenai VPN",
-      "events": 268
-    },
-    {
       "slug": "xeko-ai",
       "name": "XekoAI",
       "events": 261
-    },
-    {
-      "slug": "bens-vpn",
-      "name": "Ben's VPN",
-      "events": 257
-    },
-    {
-      "slug": "gru-vpn",
-      "name": "Gru VPN",
-      "events": 248
     },
     {
       "slug": "ams-uslugi",
@@ -245,34 +165,14 @@
       "events": 243
     },
     {
-      "slug": "timevpns",
-      "name": "TimeVPNs",
-      "events": 242
-    },
-    {
-      "slug": "myvpn",
-      "name": "MyVPN",
-      "events": 237
-    },
-    {
       "slug": "sberpravo",
       "name": "СберПраво",
       "events": 234
     },
     {
-      "slug": "vpnet",
-      "name": "VPNET",
-      "events": 226
-    },
-    {
       "slug": "kion",
       "name": "KION",
       "events": 223
-    },
-    {
-      "slug": "horizon-vpn",
-      "name": "Horizon VPN",
-      "events": 222
     },
     {
       "slug": "svoi-chat",
@@ -310,11 +210,6 @@
       "events": 180
     },
     {
-      "slug": "pipster-vpn",
-      "name": "Pipster VPN",
-      "events": 174
-    },
-    {
       "slug": "oplata-info",
       "name": "Oplata.Info",
       "events": 158
@@ -335,19 +230,9 @@
       "events": 152
     },
     {
-      "slug": "lastdepvpn",
-      "name": "LastdepVPN",
-      "events": 143
-    },
-    {
       "slug": "mymood",
       "name": "MyMood",
       "events": 141
-    },
-    {
-      "slug": "skip-vpn",
-      "name": "SKIP VPN",
-      "events": 139
     },
     {
       "slug": "vsegda-love",
@@ -385,24 +270,9 @@
       "events": 123
     },
     {
-      "slug": "tulip-vpn",
-      "name": "TULIP VPN",
-      "events": 122
-    },
-    {
       "slug": "chitli-love",
       "name": "Chitli Love",
       "events": 121
-    },
-    {
-      "slug": "atlanta-vpn",
-      "name": "Atlanta VPN",
-      "events": 119
-    },
-    {
-      "slug": "red-shield-vpn",
-      "name": "Red Shield VPN",
-      "events": 117
     },
     {
       "slug": "avfax",
@@ -420,24 +290,9 @@
       "events": 110
     },
     {
-      "slug": "nosok-vpn",
-      "name": "Носок VPN",
-      "events": 110
-    },
-    {
       "slug": "startomni",
       "name": "STARTOMNI",
       "events": 109
-    },
-    {
-      "slug": "appa-vpn",
-      "name": "Appa VPN",
-      "events": 109
-    },
-    {
-      "slug": "ejx-vpn",
-      "name": "EJX VPN",
-      "events": 108
     },
     {
       "slug": "avto-ekspert",
@@ -470,29 +325,9 @@
       "events": 97
     },
     {
-      "slug": "tiptop-vpn",
-      "name": "TipTop VPN",
-      "events": 96
-    },
-    {
-      "slug": "zip-vpn",
-      "name": "ZiP VPN",
-      "events": 95
-    },
-    {
       "slug": "smotreshka",
       "name": "Смотрёшка",
       "events": 93
-    },
-    {
-      "slug": "dyadya-vanya",
-      "name": "Дядя Ваня",
-      "events": 93
-    },
-    {
-      "slug": "oko-vpn",
-      "name": "OKO VPN",
-      "events": 92
     },
     {
       "slug": "fastlove",
@@ -500,19 +335,9 @@
       "events": 91
     },
     {
-      "slug": "vless-space",
-      "name": "VLESS SPACE",
-      "events": 90
-    },
-    {
       "slug": "redflag-social",
       "name": "RedFlag Social",
       "events": 89
-    },
-    {
-      "slug": "milas-vpn",
-      "name": "MiLAS VPN",
-      "events": 86
     },
     {
       "slug": "vk-video-premium",
@@ -525,11 +350,6 @@
       "events": 83
     },
     {
-      "slug": "oversecurevpn",
-      "name": "OversecureVPN",
-      "events": 81
-    },
-    {
       "slug": "rusgpt",
       "name": "RUSGPT",
       "events": 79
@@ -538,11 +358,6 @@
       "slug": "hugly",
       "name": "Hugly",
       "events": 79
-    },
-    {
-      "slug": "airlink-vpn",
-      "name": "AirLink VPN",
-      "events": 77
     },
     {
       "slug": "wegpt",
@@ -565,21 +380,6 @@
       "events": 73
     },
     {
-      "slug": "flozvpn",
-      "name": "FlozVPN",
-      "events": 72
-    },
-    {
-      "slug": "velvet-vpn",
-      "name": "Velvet VPN",
-      "events": 72
-    },
-    {
-      "slug": "x-rocket-vpn",
-      "name": "X Rocket VPN",
-      "events": 72
-    },
-    {
       "slug": "microchecker",
       "name": "Microchecker.net",
       "events": 71
@@ -588,11 +388,6 @@
       "slug": "vidu-ai",
       "name": "Vidu AI",
       "events": 70
-    },
-    {
-      "slug": "granit-vpn",
-      "name": "Гранит VPN",
-      "events": 69
     },
     {
       "slug": "crystal-flowers",
@@ -605,18 +400,8 @@
       "events": 66
     },
     {
-      "slug": "snow-vpn",
-      "name": "Snow VPN",
-      "events": 65
-    },
-    {
       "slug": "mamba",
       "name": "Mamba",
-      "events": 65
-    },
-    {
-      "slug": "ciphra-vpn",
-      "name": "Ciphra VPN",
       "events": 65
     },
     {
@@ -650,11 +435,6 @@
       "events": 62
     },
     {
-      "slug": "lumo-vpn",
-      "name": "Lumo VPN",
-      "events": 61
-    },
-    {
       "slug": "avtogram-app",
       "name": "Avtogram.app",
       "events": 60
@@ -675,18 +455,8 @@
       "events": 57
     },
     {
-      "slug": "bebra-vpn",
-      "name": "Bebra VPN",
-      "events": 56
-    },
-    {
       "slug": "pravoe-polusharie-introverta",
       "name": "Правое полушарие Интроверта",
-      "events": 56
-    },
-    {
-      "slug": "now-vpn",
-      "name": "Now VPN",
       "events": 56
     },
     {
@@ -735,18 +505,8 @@
       "events": 48
     },
     {
-      "slug": "tuman-vpn",
-      "name": "Tuman VPN",
-      "events": 48
-    },
-    {
       "slug": "kaspersky-plus",
       "name": "Kaspersky Plus",
-      "events": 47
-    },
-    {
-      "slug": "lagom-vpn",
-      "name": "Lagom VPN",
       "events": 47
     },
     {
@@ -760,16 +520,6 @@
       "events": 47
     },
     {
-      "slug": "qik-vpn",
-      "name": "QIK VPN",
-      "events": 45
-    },
-    {
-      "slug": "amnezia-premium",
-      "name": "Amnezia Premium",
-      "events": 45
-    },
-    {
       "slug": "sea-soul",
       "name": "Sea Soul",
       "events": 43
@@ -780,11 +530,6 @@
       "events": 43
     },
     {
-      "slug": "hobby-vpn",
-      "name": "Hobby VPN",
-      "events": 43
-    },
-    {
       "slug": "info-portal",
       "name": "Info-portal.me",
       "events": 40
@@ -792,11 +537,6 @@
     {
       "slug": "telamon-cleaner",
       "name": "Telamon Cleaner",
-      "events": 39
-    },
-    {
-      "slug": "ded-proxy-vpn",
-      "name": "Дед Proxy (Дед VPN)",
       "events": 39
     },
     {
@@ -820,11 +560,6 @@
       "events": 37
     },
     {
-      "slug": "vzor-vpn",
-      "name": "VZOR VPN",
-      "events": 37
-    },
-    {
       "slug": "costext",
       "name": "Costext",
       "events": 36
@@ -838,11 +573,6 @@
       "slug": "dragon-family",
       "name": "Dragon Family",
       "events": 36
-    },
-    {
-      "slug": "adrenaline-vpn",
-      "name": "Adrenaline VPN",
-      "events": 34
     },
     {
       "slug": "maps-me",
@@ -875,11 +605,6 @@
       "events": 31
     },
     {
-      "slug": "wizard-vpn",
-      "name": "Wizard VPN",
-      "events": 31
-    },
-    {
       "slug": "cub-ai",
       "name": "Cub AI",
       "events": 31
@@ -892,11 +617,6 @@
     {
       "slug": "beeline-books",
       "name": "книги билайн",
-      "events": 29
-    },
-    {
-      "slug": "browsec-vpn",
-      "name": "Browsec VPN",
       "events": 29
     },
     {
@@ -940,21 +660,6 @@
       "events": 26
     },
     {
-      "slug": "buzz-vpn",
-      "name": "BUZZ VPN",
-      "events": 25
-    },
-    {
-      "slug": "anonch-vpn",
-      "name": "Anonch VPN",
-      "events": 25
-    },
-    {
-      "slug": "hidemy-name-vpn",
-      "name": "hidemy.name VPN",
-      "events": 25
-    },
-    {
       "slug": "rutube",
       "name": "RUTUBE",
       "events": 25
@@ -962,16 +667,6 @@
     {
       "slug": "cybershoke",
       "name": "CYBERSHOKE",
-      "events": 24
-    },
-    {
-      "slug": "incy-vpn",
-      "name": "Incy VPN",
-      "events": 24
-    },
-    {
-      "slug": "vpn-pink",
-      "name": "VPN Pink",
       "events": 24
     },
     {
@@ -1000,11 +695,6 @@
       "events": 23
     },
     {
-      "slug": "ulta-vpn",
-      "name": "Ульта VPN",
-      "events": 23
-    },
-    {
       "slug": "ebidoebi",
       "name": "Ёбидоёби",
       "events": 23
@@ -1030,18 +720,8 @@
       "events": 21
     },
     {
-      "slug": "itop-vpn",
-      "name": "iTop VPN",
-      "events": 21
-    },
-    {
       "slug": "chitaenergosbyt",
       "name": "Читаэнергосбыт",
-      "events": 21
-    },
-    {
-      "slug": "ogon-vpn",
-      "name": "Огонь VPN",
       "events": 21
     },
     {
@@ -1080,16 +760,6 @@
       "events": 19
     },
     {
-      "slug": "ufo-vpn",
-      "name": "UFO VPN",
-      "events": 19
-    },
-    {
-      "slug": "hype-vpn-international",
-      "name": "HYPE VPN International",
-      "events": 18
-    },
-    {
       "slug": "songhit",
       "name": "SongHit",
       "events": 18
@@ -1112,11 +782,6 @@
     {
       "slug": "mail-space",
       "name": "Mail Space",
-      "events": 17
-    },
-    {
-      "slug": "lvcha-vpn",
-      "name": "LVCHA VPN",
       "events": 17
     },
     {
@@ -1145,18 +810,8 @@
       "events": 16
     },
     {
-      "slug": "vpn-proxy-master",
-      "name": "VPN Proxy Master",
-      "events": 16
-    },
-    {
       "slug": "antiperekup",
       "name": "Антиперекуп",
-      "events": 16
-    },
-    {
-      "slug": "happ-plus",
-      "name": "Happ Plus",
       "events": 16
     },
     {
@@ -1167,11 +822,6 @@
     {
       "slug": "chatgram",
       "name": "Chatgram",
-      "events": 15
-    },
-    {
-      "slug": "adguard-vpn",
-      "name": "AdGuard VPN",
       "events": 15
     },
     {
@@ -1205,21 +855,6 @@
       "events": 15
     },
     {
-      "slug": "kosmovpn",
-      "name": "KosmoVPN",
-      "events": 15
-    },
-    {
-      "slug": "zoogvpn",
-      "name": "ZoogVPN",
-      "events": 14
-    },
-    {
-      "slug": "keep-secure-vpn",
-      "name": "Keep Secure VPN",
-      "events": 14
-    },
-    {
       "slug": "mysticbank",
       "name": "mysticbank.ru",
       "events": 14
@@ -1242,11 +877,6 @@
     {
       "slug": "dipsic",
       "name": "DIPSIC",
-      "events": 14
-    },
-    {
-      "slug": "legendary-vpn",
-      "name": "Legendary VPN",
       "events": 14
     },
     {
@@ -1308,11 +938,6 @@
       "slug": "dnevnik-pro",
       "name": "Дневник.ру ПРО",
       "events": 12
-    },
-    {
-      "slug": "step-vpn",
-      "name": "Step VPN",
-      "events": 11
     },
     {
       "slug": "exitlag",
@@ -1390,11 +1015,6 @@
       "events": 10
     },
     {
-      "slug": "norm-vpn",
-      "name": "Норм VPN",
-      "events": 9
-    },
-    {
       "slug": "umschool",
       "name": "Умскул",
       "events": 9
@@ -1407,11 +1027,6 @@
     {
       "slug": "ecru",
       "name": "ECRU",
-      "events": 9
-    },
-    {
-      "slug": "yubust",
-      "name": "ЮБуст",
       "events": 9
     },
     {
@@ -1435,11 +1050,6 @@
       "events": 9
     },
     {
-      "slug": "gross-vpn",
-      "name": "GROSS VPN",
-      "events": 9
-    },
-    {
       "slug": "airbrush",
       "name": "Airbrush",
       "events": 9
@@ -1460,11 +1070,6 @@
       "events": 8
     },
     {
-      "slug": "capybaravpn",
-      "name": "CapybaraVPN",
-      "events": 8
-    },
-    {
       "slug": "enoto",
       "name": "Enoto",
       "events": 8
@@ -1480,11 +1085,6 @@
       "events": 8
     },
     {
-      "slug": "planet-vpn",
-      "name": "Planet VPN",
-      "events": 8
-    },
-    {
       "slug": "avtodossie",
       "name": "АвтоДосье",
       "events": 8
@@ -1497,11 +1097,6 @@
     {
       "slug": "klinika-na-pirogova",
       "name": "Клиника на Пирогова",
-      "events": 8
-    },
-    {
-      "slug": "avrora-vpn",
-      "name": "Avrora VPN",
       "events": 8
     },
     {
@@ -1527,11 +1122,6 @@
     {
       "slug": "moskovskiy-transport",
       "name": "Московский транспорт",
-      "events": 7
-    },
-    {
-      "slug": "kakadu-vpn",
-      "name": "Kakadu VPN",
       "events": 7
     },
     {
@@ -1655,11 +1245,6 @@
       "events": 6
     },
     {
-      "slug": "blancvpn",
-      "name": "BlancVPN",
-      "events": 6
-    },
-    {
       "slug": "amazing-online",
       "name": "AMAZING Online",
       "events": 6
@@ -1712,11 +1297,6 @@
     {
       "slug": "tutu",
       "name": "Туту",
-      "events": 5
-    },
-    {
-      "slug": "paper-vpn",
-      "name": "Paper VPN",
       "events": 5
     },
     {
@@ -2010,11 +1590,6 @@
       "events": 3
     },
     {
-      "slug": "windscribe",
-      "name": "Windscribe",
-      "events": 3
-    },
-    {
       "slug": "birch-sankt-peterburg",
       "name": "Birch (Санкт-Петербург)",
       "events": 3
@@ -2132,11 +1707,6 @@
     {
       "slug": "chetyre-lapy",
       "name": "Четыре Лапы",
-      "events": 3
-    },
-    {
-      "slug": "jumpjumpvpn",
-      "name": "JumpJumpVPN",
       "events": 3
     },
     {
@@ -2375,11 +1945,6 @@
       "events": 2
     },
     {
-      "slug": "platovpn",
-      "name": "PlatoVPN",
-      "events": 2
-    },
-    {
       "slug": "tsifral-servis",
       "name": "Цифрал-Сервис",
       "events": 2
@@ -2520,18 +2085,8 @@
       "events": 2
     },
     {
-      "slug": "cyberghost-vpn",
-      "name": "CyberGhost VPN",
-      "events": 2
-    },
-    {
       "slug": "100ballnyy-repetitor",
       "name": "100балльный репетитор",
-      "events": 2
-    },
-    {
-      "slug": "astrill-vpn",
-      "name": "Astrill VPN",
       "events": 2
     },
     {
@@ -2565,23 +2120,8 @@
       "events": 2
     },
     {
-      "slug": "liberty-vpn",
-      "name": "LIBERTY VPN",
-      "events": 2
-    },
-    {
-      "slug": "kavkazvpn",
-      "name": "KavkazVPN",
-      "events": 2
-    },
-    {
       "slug": "chad-ai",
       "name": "Chad AI",
-      "events": 2
-    },
-    {
-      "slug": "realityvpn",
-      "name": "RealityVPN",
       "events": 2
     },
     {
@@ -2642,11 +2182,6 @@
     {
       "slug": "scanwill",
       "name": "ScanWill",
-      "events": 2
-    },
-    {
-      "slug": "hap-vpn",
-      "name": "HAP VPN",
       "events": 2
     },
     {
@@ -3030,11 +2565,6 @@
       "events": 1
     },
     {
-      "slug": "octohide-vpn",
-      "name": "Octohide VPN",
-      "events": 1
-    },
-    {
       "slug": "yota",
       "name": "Yota",
       "events": 1
@@ -3310,11 +2840,6 @@
       "events": 1
     },
     {
-      "slug": "vpn-hub",
-      "name": "VPN Hub",
-      "events": 1
-    },
-    {
       "slug": "lauf",
       "name": "LAUF!",
       "events": 1
@@ -3545,11 +3070,6 @@
       "events": 1
     },
     {
-      "slug": "vpn-us",
-      "name": "VPN US",
-      "events": 1
-    },
-    {
       "slug": "haier",
       "name": "Haier",
       "events": 1
@@ -3607,11 +3127,6 @@
     {
       "slug": "russian-army-theatre",
       "name": "Театр Российской Армии",
-      "events": 1
-    },
-    {
-      "slug": "dino-vpn",
-      "name": "Dino VPN (dino-help.com)",
       "events": 1
     },
     {
@@ -3705,11 +3220,6 @@
       "events": 1
     },
     {
-      "slug": "netgrid-host-vpn",
-      "name": "NetGrid Host VPN",
-      "events": 1
-    },
-    {
       "slug": "market-deliveri",
       "name": "Маркет Деливери",
       "events": 1
@@ -3720,18 +3230,8 @@
       "events": 1
     },
     {
-      "slug": "x-vpn",
-      "name": "X-VPN",
-      "events": 1
-    },
-    {
       "slug": "fotoperevod",
       "name": "Fotoperevod",
-      "events": 1
-    },
-    {
-      "slug": "nordvpn",
-      "name": "NordVPN",
       "events": 1
     },
     {
@@ -3742,11 +3242,6 @@
     {
       "slug": "taganka-theatre",
       "name": "Театр на Таганке",
-      "events": 1
-    },
-    {
-      "slug": "proton-vpn",
-      "name": "Proton VPN",
       "events": 1
     },
     {
@@ -3762,7 +3257,7 @@
       "share_percent": 35.3
     },
     {
-      "category": "VPN и безопасность",
+      "category": "Безопасность и антивирусы",
       "events": 16692,
       "share_percent": 28.6
     },
@@ -3826,7 +3321,7 @@
       "Финансовый сервис": 283,
       "Развлечения и подписки": 273,
       "Сервис": 168,
-      "VPN и безопасность": 113,
+      "Безопасность и антивирусы": 113,
       "ИИ-сервис": 111,
       "Путешествия и транспорт": 86,
       "Образование": 61,
