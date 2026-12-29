@@ -1,0 +1,3711 @@
+{
+  "schema_version": 1,
+  "report_id": "spisaniya-dekabr-2026",
+  "report_type": "monthly_interest",
+  "period_start": "2026-12-01",
+  "period_end": "2026-12-31",
+  "timezone": "Asia/Novosibirsk",
+  "generated_at": "2026-12-27",
+  "data_revision": 1,
+  "methodology_version": "monthly-organic-v1",
+  "eligible_event_definition": {
+    "event_name": "seo_merchant_view",
+    "traffic_sources": [
+      "yandex",
+      "google",
+      "other_search"
+    ],
+    "excluded_device_types": [
+      "bot"
+    ],
+    "metric_semantics": "pageview events, not unique users"
+  },
+  "totals": {
+    "eligible_organic_merchant_pageview_events": 34015,
+    "by_source": {
+      "yandex": 34004,
+      "google": 0,
+      "other_search": 11
+    }
+  },
+  "top_merchants": [
+    {
+      "slug": "fotonic-online",
+      "name": "Фотоник (Fotonic)",
+      "events": 2122
+    },
+    {
+      "slug": "tapgpt",
+      "name": "TapGPT",
+      "events": 1612
+    },
+    {
+      "slug": "tutorplace",
+      "name": "TutorPlace",
+      "events": 1552
+    },
+    {
+      "slug": "albomika",
+      "name": "Персоника (Альбомика)",
+      "events": 1532
+    },
+    {
+      "slug": "informhub",
+      "name": "InformHub",
+      "events": 1495
+    },
+    {
+      "slug": "neuroshot",
+      "name": "Neuroshot.RU",
+      "events": 1355
+    },
+    {
+      "slug": "mooncloud-ltd",
+      "name": "MoonCloud",
+      "events": 1218
+    },
+    {
+      "slug": "microchecker",
+      "name": "Microchecker.net",
+      "events": 1210
+    },
+    {
+      "slug": "followpulse",
+      "name": "FollowPulse",
+      "events": 1133
+    },
+    {
+      "slug": "uznaisebia",
+      "name": "Узнай Себя",
+      "events": 959
+    },
+    {
+      "slug": "ryadyshkom",
+      "name": "Рядышком",
+      "events": 686
+    },
+    {
+      "slug": "smotrim-kinopoisk",
+      "name": "Смотрим на Кинопоиске",
+      "events": 617
+    },
+    {
+      "slug": "poslaniya",
+      "name": "Poslaniya",
+      "events": 596
+    },
+    {
+      "slug": "maketa",
+      "name": "Макета (Maketa)",
+      "events": 537
+    },
+    {
+      "slug": "frendi-ai",
+      "name": "Frendi AI",
+      "events": 498
+    },
+    {
+      "slug": "ender-love",
+      "name": "Ender Love",
+      "events": 493
+    },
+    {
+      "slug": "followbox",
+      "name": "FollowBox",
+      "events": 461
+    },
+    {
+      "slug": "lovepage",
+      "name": "LovePage",
+      "events": 429
+    },
+    {
+      "slug": "pickme",
+      "name": "Pickme",
+      "events": 424
+    },
+    {
+      "slug": "shtrafoff-net",
+      "name": "Shtrafoff.net",
+      "events": 376
+    },
+    {
+      "slug": "shtrafchik",
+      "name": "Штрафчик",
+      "events": 317
+    },
+    {
+      "slug": "lovetracker",
+      "name": "LoveTracker",
+      "events": 309
+    },
+    {
+      "slug": "promomento",
+      "name": "ПРОмоменты (ProMomento)",
+      "events": 296
+    },
+    {
+      "slug": "picnetic",
+      "name": "Picnetic AI",
+      "events": 287
+    },
+    {
+      "slug": "alltrust",
+      "name": "AllTrust",
+      "events": 282
+    },
+    {
+      "slug": "savewave",
+      "name": "SaveWave",
+      "events": 253
+    },
+    {
+      "slug": "aiutami-pro",
+      "name": "Aiutami.pro",
+      "events": 249
+    },
+    {
+      "slug": "vsetrack",
+      "name": "VseTrack",
+      "events": 247
+    },
+    {
+      "slug": "sberpravo",
+      "name": "СберПраво",
+      "events": 226
+    },
+    {
+      "slug": "vsegda-love",
+      "name": "Vsegda Love",
+      "events": 210
+    },
+    {
+      "slug": "faksa",
+      "name": "Faksa",
+      "events": 195
+    },
+    {
+      "slug": "novaportal",
+      "name": "NovaPortal",
+      "events": 191
+    },
+    {
+      "slug": "pochtacase",
+      "name": "PochtaCase",
+      "events": 191
+    },
+    {
+      "slug": "startomni",
+      "name": "STARTOMNI",
+      "events": 189
+    },
+    {
+      "slug": "start",
+      "name": "START",
+      "events": 186
+    },
+    {
+      "slug": "kion",
+      "name": "KION",
+      "events": 177
+    },
+    {
+      "slug": "svoi-chat",
+      "name": "Svoi Chat",
+      "events": 176
+    },
+    {
+      "slug": "moboreader",
+      "name": "MoboReader",
+      "events": 173
+    },
+    {
+      "slug": "vidu-my",
+      "name": "Vidu.my",
+      "events": 172
+    },
+    {
+      "slug": "ams-uslugi",
+      "name": "AMS услуги",
+      "events": 169
+    },
+    {
+      "slug": "lavipic",
+      "name": "LaviPic",
+      "events": 166
+    },
+    {
+      "slug": "chatgptfast",
+      "name": "ChatGPTFast",
+      "events": 163
+    },
+    {
+      "slug": "viju",
+      "name": "viju",
+      "events": 158
+    },
+    {
+      "slug": "orho-ai",
+      "name": "Orho AI",
+      "events": 157
+    },
+    {
+      "slug": "kino1tv",
+      "name": "КИНО1ТВ",
+      "events": 147
+    },
+    {
+      "slug": "courseplanet",
+      "name": "CoursePlanet",
+      "events": 142
+    },
+    {
+      "slug": "gpt-one",
+      "name": "GPT ONE",
+      "events": 139
+    },
+    {
+      "slug": "socialvisor",
+      "name": "SocialVisor",
+      "events": 132
+    },
+    {
+      "slug": "kaspersky-plus",
+      "name": "Kaspersky Plus",
+      "events": 126
+    },
+    {
+      "slug": "deepsearch",
+      "name": "DeepSearch.ru",
+      "events": 116
+    },
+    {
+      "slug": "editorphoto",
+      "name": "Editorphoto (editorphoto.ru)",
+      "events": 114
+    },
+    {
+      "slug": "cash-pro",
+      "name": "КэшПро (Cash-Pro)",
+      "events": 113
+    },
+    {
+      "slug": "vidu-ai",
+      "name": "Vidu AI",
+      "events": 112
+    },
+    {
+      "slug": "zaymovik",
+      "name": "Займовик (Zaymovik)",
+      "events": 108
+    },
+    {
+      "slug": "vk-video-premium",
+      "name": "VK Видео Premium",
+      "events": 105
+    },
+    {
+      "slug": "gamezlab",
+      "name": "GameLab (GamezLab)",
+      "events": 105
+    },
+    {
+      "slug": "generatorpesen",
+      "name": "Генератор Песен",
+      "events": 100
+    },
+    {
+      "slug": "beautylabor",
+      "name": "BeautyLabor (Международный Университет Технологий Красоты)",
+      "events": 99
+    },
+    {
+      "slug": "antiplago",
+      "name": "Antiplago",
+      "events": 94
+    },
+    {
+      "slug": "spirit-fitness",
+      "name": "Spirit. Fitness",
+      "events": 92
+    },
+    {
+      "slug": "gochatix",
+      "name": "GoChatix",
+      "events": 89
+    },
+    {
+      "slug": "oplata-info",
+      "name": "Oplata.Info",
+      "events": 88
+    },
+    {
+      "slug": "slidy-ai",
+      "name": "Slidy AI",
+      "events": 87
+    },
+    {
+      "slug": "avto-ekspert",
+      "name": "Авто Эксперт",
+      "events": 86
+    },
+    {
+      "slug": "videohoho",
+      "name": "VideoHoho",
+      "events": 85
+    },
+    {
+      "slug": "gamesport",
+      "name": "GameSport",
+      "events": 85
+    },
+    {
+      "slug": "skazhi-app",
+      "name": "Skazhi.app",
+      "events": 84
+    },
+    {
+      "slug": "tribute",
+      "name": "Tribute",
+      "events": 84
+    },
+    {
+      "slug": "rusgpt",
+      "name": "RUSGPT",
+      "events": 84
+    },
+    {
+      "slug": "dipsic",
+      "name": "DIPSIC",
+      "events": 83
+    },
+    {
+      "slug": "skillpromo",
+      "name": "SkillPromo",
+      "events": 82
+    },
+    {
+      "slug": "anonusrobot",
+      "name": "Анонимный чат (@anonusrobot)",
+      "events": 82
+    },
+    {
+      "slug": "smotreshka",
+      "name": "Смотрёшка",
+      "events": 81
+    },
+    {
+      "slug": "ddx-fitness",
+      "name": "DDX Fitness",
+      "events": 74
+    },
+    {
+      "slug": "fingrass",
+      "name": "Fingrass (Финграс)",
+      "events": 73
+    },
+    {
+      "slug": "websfera",
+      "name": "WebSfera",
+      "events": 73
+    },
+    {
+      "slug": "fitness-house",
+      "name": "Fitness House",
+      "events": 73
+    },
+    {
+      "slug": "tdm-servis",
+      "name": "ТДМ-Сервис",
+      "events": 71
+    },
+    {
+      "slug": "chatgram",
+      "name": "Chatgram",
+      "events": 70
+    },
+    {
+      "slug": "fitbot-ai",
+      "name": "FitBot AI",
+      "events": 69
+    },
+    {
+      "slug": "mymood",
+      "name": "MyMood",
+      "events": 69
+    },
+    {
+      "slug": "dessension",
+      "name": "Dessension",
+      "events": 68
+    },
+    {
+      "slug": "xeko-ai",
+      "name": "XekoAI",
+      "events": 68
+    },
+    {
+      "slug": "fotoperevod",
+      "name": "Fotoperevod",
+      "events": 68
+    },
+    {
+      "slug": "imls",
+      "name": "ИМЛС",
+      "events": 67
+    },
+    {
+      "slug": "alfa-zashchitnik",
+      "name": "АльфаЗащитник (Альфа-Защитник)",
+      "events": 65
+    },
+    {
+      "slug": "8super",
+      "name": "8Super",
+      "events": 64
+    },
+    {
+      "slug": "neurabot-space",
+      "name": "NeuraBot",
+      "events": 64
+    },
+    {
+      "slug": "docuone",
+      "name": "DocuOne",
+      "events": 62
+    },
+    {
+      "slug": "gym-bot",
+      "name": "Gymbot",
+      "events": 62
+    },
+    {
+      "slug": "fastlove",
+      "name": "FastLove",
+      "events": 62
+    },
+    {
+      "slug": "blurrr",
+      "name": "blurrr",
+      "events": 59
+    },
+    {
+      "slug": "chitli-love",
+      "name": "Chitli Love",
+      "events": 59
+    },
+    {
+      "slug": "wsora",
+      "name": "Wsora",
+      "events": 59
+    },
+    {
+      "slug": "wace-ai",
+      "name": "Wace AI",
+      "events": 58
+    },
+    {
+      "slug": "blink-vip",
+      "name": "Блинк (Blink VIP)",
+      "events": 58
+    },
+    {
+      "slug": "kids-apps",
+      "name": "Кидс Аппс",
+      "events": 57
+    },
+    {
+      "slug": "verocheck",
+      "name": "VeroCheck",
+      "events": 57
+    },
+    {
+      "slug": "costext",
+      "name": "Costext",
+      "events": 56
+    },
+    {
+      "slug": "avcheck",
+      "name": "AVCHECK",
+      "events": 56
+    },
+    {
+      "slug": "vklovery",
+      "name": "VKlovery (VKloveryBot)",
+      "events": 55
+    },
+    {
+      "slug": "v380",
+      "name": "V380",
+      "events": 55
+    },
+    {
+      "slug": "trackscan",
+      "name": "TrackScan",
+      "events": 53
+    },
+    {
+      "slug": "nea-photo",
+      "name": "Néa (neapp.art)",
+      "events": 51
+    },
+    {
+      "slug": "avtogram-app",
+      "name": "Avtogram.app",
+      "events": 50
+    },
+    {
+      "slug": "aiwizard-chat",
+      "name": "AI Wizard",
+      "events": 50
+    },
+    {
+      "slug": "carhiv",
+      "name": "CarHiv",
+      "events": 50
+    },
+    {
+      "slug": "astrosha",
+      "name": "Астроша",
+      "events": 49
+    },
+    {
+      "slug": "chatgptspeed",
+      "name": "CatSpeed (ChatGPTSpeed)",
+      "events": 48
+    },
+    {
+      "slug": "info-portal",
+      "name": "Info-portal.me",
+      "events": 45
+    },
+    {
+      "slug": "izuchaem-tantsy",
+      "name": "Изучаем танцы",
+      "events": 45
+    },
+    {
+      "slug": "rutube",
+      "name": "RUTUBE",
+      "events": 45
+    },
+    {
+      "slug": "trakpo",
+      "name": "TRAKPO",
+      "events": 44
+    },
+    {
+      "slug": "tarotino",
+      "name": "Tarotino (Курс Таро)",
+      "events": 43
+    },
+    {
+      "slug": "aigptchat",
+      "name": "AIGptChat",
+      "events": 42
+    },
+    {
+      "slug": "study24-ai",
+      "name": "Study AI (Study24)",
+      "events": 42
+    },
+    {
+      "slug": "opengen-site",
+      "name": "OPENGEN",
+      "events": 42
+    },
+    {
+      "slug": "maps-me",
+      "name": "MAPS.ME",
+      "events": 41
+    },
+    {
+      "slug": "cub-ai",
+      "name": "Cub AI",
+      "events": 41
+    },
+    {
+      "slug": "chataistore",
+      "name": "ChatAIStore (AI STORE)",
+      "events": 41
+    },
+    {
+      "slug": "infourok",
+      "name": "Инфоурок",
+      "events": 40
+    },
+    {
+      "slug": "delimobil-subscription",
+      "name": "Подписка Делимобиль",
+      "events": 39
+    },
+    {
+      "slug": "rbc-subscription",
+      "name": "Подписка на РБК",
+      "events": 39
+    },
+    {
+      "slug": "preza-ai",
+      "name": "PREZA",
+      "events": 39
+    },
+    {
+      "slug": "match-premier",
+      "name": "МАТЧ ПРЕМЬЕР",
+      "events": 38
+    },
+    {
+      "slug": "lumi-practicum",
+      "name": "Луми от Яндекс Практикума",
+      "events": 38
+    },
+    {
+      "slug": "bibinto",
+      "name": "Бибинто",
+      "events": 37
+    },
+    {
+      "slug": "hugly",
+      "name": "Hugly",
+      "events": 36
+    },
+    {
+      "slug": "tvoe-live",
+      "name": "ТВОЁ (TVOЁ)",
+      "events": 36
+    },
+    {
+      "slug": "twinby",
+      "name": "Twinby",
+      "events": 35
+    },
+    {
+      "slug": "gearup",
+      "name": "GearUP",
+      "events": 35
+    },
+    {
+      "slug": "aivatar",
+      "name": "Aivatar",
+      "events": 34
+    },
+    {
+      "slug": "vk-dating",
+      "name": "VK Знакомства",
+      "events": 34
+    },
+    {
+      "slug": "slimspace",
+      "name": "Slim Space",
+      "events": 34
+    },
+    {
+      "slug": "aicloudgpt",
+      "name": "AiCloudGPT",
+      "events": 34
+    },
+    {
+      "slug": "ubundle",
+      "name": "uBundle",
+      "events": 33
+    },
+    {
+      "slug": "soczaem",
+      "name": "Soczaem (Вам Одобрят)",
+      "events": 33
+    },
+    {
+      "slug": "mkk-florin",
+      "name": "МКК Флорин",
+      "events": 33
+    },
+    {
+      "slug": "aipoint-space",
+      "name": "AiPOINT",
+      "events": 33
+    },
+    {
+      "slug": "ai-lime",
+      "name": "AI Lime",
+      "events": 33
+    },
+    {
+      "slug": "redflag-social",
+      "name": "RedFlag Social",
+      "events": 32
+    },
+    {
+      "slug": "pravoe-polusharie-introverta",
+      "name": "Правое полушарие Интроверта",
+      "events": 32
+    },
+    {
+      "slug": "sea-soul",
+      "name": "Sea Soul",
+      "events": 32
+    },
+    {
+      "slug": "cyberhero",
+      "name": "CYBERHERO",
+      "events": 32
+    },
+    {
+      "slug": "kampus-ai",
+      "name": "Кэмп (Кампус)",
+      "events": 31
+    },
+    {
+      "slug": "neurogen-pro",
+      "name": "Нейроген (Neurogen)",
+      "events": 31
+    },
+    {
+      "slug": "scoring-bureau",
+      "name": "Скоринг Бюро",
+      "events": 30
+    },
+    {
+      "slug": "videra-pro",
+      "name": "VIDERA PRO",
+      "events": 30
+    },
+    {
+      "slug": "unitiki",
+      "name": "Unitiki",
+      "events": 29
+    },
+    {
+      "slug": "origino",
+      "name": "Origino",
+      "events": 28
+    },
+    {
+      "slug": "kupikod",
+      "name": "KUPIKOD",
+      "events": 28
+    },
+    {
+      "slug": "aistock-chat",
+      "name": "AI Stock",
+      "events": 28
+    },
+    {
+      "slug": "plati-chastyami",
+      "name": "Плати частями",
+      "events": 27
+    },
+    {
+      "slug": "aimade-online",
+      "name": "AI Made",
+      "events": 27
+    },
+    {
+      "slug": "avtodossie",
+      "name": "АвтоДосье",
+      "events": 27
+    },
+    {
+      "slug": "avfax",
+      "name": "AVFax",
+      "events": 26
+    },
+    {
+      "slug": "wegpt",
+      "name": "WeGPT",
+      "events": 26
+    },
+    {
+      "slug": "vera-ii-psiholog",
+      "name": "Вера ИИ психолог",
+      "events": 26
+    },
+    {
+      "slug": "5post",
+      "name": "5Post",
+      "events": 25
+    },
+    {
+      "slug": "bolshoe-tv",
+      "name": "Большое ТВ",
+      "events": 25
+    },
+    {
+      "slug": "nofit",
+      "name": "NoFit (nofit.ru)",
+      "events": 25
+    },
+    {
+      "slug": "logiklayk-logiclike",
+      "name": "ЛогикЛайк (LogicLike)",
+      "events": 24
+    },
+    {
+      "slug": "rutube-x-start",
+      "name": "RUTUBE x START",
+      "events": 24
+    },
+    {
+      "slug": "dr-web",
+      "name": "Dr.Web",
+      "events": 24
+    },
+    {
+      "slug": "tetrika",
+      "name": "Тетрика",
+      "events": 24
+    },
+    {
+      "slug": "fitstars",
+      "name": "FitStars",
+      "events": 24
+    },
+    {
+      "slug": "mylovebot",
+      "name": "LoveBot (MyLoveBot)",
+      "events": 24
+    },
+    {
+      "slug": "mindmuscles",
+      "name": "MindMuscles",
+      "events": 24
+    },
+    {
+      "slug": "beboo",
+      "name": "Beboo",
+      "events": 23
+    },
+    {
+      "slug": "umschool",
+      "name": "Умскул",
+      "events": 23
+    },
+    {
+      "slug": "dzencred",
+      "name": "Dzencred",
+      "events": 22
+    },
+    {
+      "slug": "sportpari",
+      "name": "SportPari",
+      "events": 22
+    },
+    {
+      "slug": "ai-avatarki",
+      "name": "AI Аватарки",
+      "events": 22
+    },
+    {
+      "slug": "chatix-ai",
+      "name": "Chatix",
+      "events": 21
+    },
+    {
+      "slug": "getcourse",
+      "name": "GetCourse",
+      "events": 21
+    },
+    {
+      "slug": "finflora",
+      "name": "Finflora (finflora.ru)",
+      "events": 21
+    },
+    {
+      "slug": "mira-labs",
+      "name": "MiraLabs (Mira Labs)",
+      "events": 21
+    },
+    {
+      "slug": "credisimo",
+      "name": "Credisimo (credisimo.ru)",
+      "events": 20
+    },
+    {
+      "slug": "veongen-ai",
+      "name": "Veongen.ai",
+      "events": 20
+    },
+    {
+      "slug": "yandex-pomoshch-ryadom",
+      "name": "Яндекс Помощь рядом",
+      "events": 20
+    },
+    {
+      "slug": "sokratic",
+      "name": "Сократик",
+      "events": 19
+    },
+    {
+      "slug": "kimi",
+      "name": "Kimi",
+      "events": 19
+    },
+    {
+      "slug": "mamba",
+      "name": "Mamba",
+      "events": 18
+    },
+    {
+      "slug": "zaimly",
+      "name": "Zaimly.ru",
+      "events": 18
+    },
+    {
+      "slug": "wink",
+      "name": "Wink",
+      "events": 18
+    },
+    {
+      "slug": "topzaeym",
+      "name": "Topzaeym (topzaeym.ru)",
+      "events": 17
+    },
+    {
+      "slug": "finorium",
+      "name": "Finorium (Финориум)",
+      "events": 17
+    },
+    {
+      "slug": "nupix",
+      "name": "Nupix.AI",
+      "events": 17
+    },
+    {
+      "slug": "cybershoke",
+      "name": "CYBERSHOKE",
+      "events": 17
+    },
+    {
+      "slug": "iqmo",
+      "name": "IQMO",
+      "events": 17
+    },
+    {
+      "slug": "usegpt",
+      "name": "UseGPT",
+      "events": 16
+    },
+    {
+      "slug": "filmora",
+      "name": "Filmora",
+      "events": 15
+    },
+    {
+      "slug": "rosbery",
+      "name": "Rosbery",
+      "events": 15
+    },
+    {
+      "slug": "skypatch",
+      "name": "SKYPATCH",
+      "events": 15
+    },
+    {
+      "slug": "music-generator-online",
+      "name": "Music Generator Online",
+      "events": 15
+    },
+    {
+      "slug": "mobilnoe-informirovanie-gazprombanka",
+      "name": "Мобильное информирование Газпромбанка",
+      "events": 15
+    },
+    {
+      "slug": "cashmagnit",
+      "name": "Кэшмагнит (cashmagnit.ru)",
+      "events": 15
+    },
+    {
+      "slug": "nexa-ai",
+      "name": "Nexa AI",
+      "events": 14
+    },
+    {
+      "slug": "mariinsky-theatre",
+      "name": "Мариинский театр",
+      "events": 14
+    },
+    {
+      "slug": "chitaenergosbyt",
+      "name": "Читаэнергосбыт",
+      "events": 14
+    },
+    {
+      "slug": "kamal-theatre",
+      "name": "Театр имени Галиасгара Камала",
+      "events": 14
+    },
+    {
+      "slug": "buksi",
+      "name": "Букси",
+      "events": 14
+    },
+    {
+      "slug": "ticketscloud",
+      "name": "TicketsCloud",
+      "events": 14
+    },
+    {
+      "slug": "omgen",
+      "name": "OMGEN",
+      "events": 14
+    },
+    {
+      "slug": "rezume-online",
+      "name": "Rezume.online",
+      "events": 13
+    },
+    {
+      "slug": "atelika",
+      "name": "Ателика",
+      "events": 13
+    },
+    {
+      "slug": "lagofast",
+      "name": "LagoFast",
+      "events": 13
+    },
+    {
+      "slug": "sotka",
+      "name": "Сотка",
+      "events": 13
+    },
+    {
+      "slug": "wfolio",
+      "name": "Wfolio",
+      "events": 13
+    },
+    {
+      "slug": "sksavto",
+      "name": "СКСавто",
+      "events": 13
+    },
+    {
+      "slug": "yota",
+      "name": "Yota",
+      "events": 13
+    },
+    {
+      "slug": "telamon-cleaner",
+      "name": "Telamon Cleaner",
+      "events": 13
+    },
+    {
+      "slug": "elkatv-family",
+      "name": "Ёлка ТВ (Elka TV)",
+      "events": 13
+    },
+    {
+      "slug": "rustore",
+      "name": "RuStore",
+      "events": 13
+    },
+    {
+      "slug": "dengitutitut",
+      "name": "ДеньгиТутиТут (DengiTutiTut)",
+      "events": 13
+    },
+    {
+      "slug": "daradar",
+      "name": "Дарадар",
+      "events": 13
+    },
+    {
+      "slug": "zaimomo",
+      "name": "Займомо (zaimomo.ru)",
+      "events": 12
+    },
+    {
+      "slug": "ai-analiz",
+      "name": "AI-Analiz",
+      "events": 12
+    },
+    {
+      "slug": "anonim-sms",
+      "name": "Anonimsms (anonim-sms.ru)",
+      "events": 12
+    },
+    {
+      "slug": "loveplanet",
+      "name": "LovePlanet",
+      "events": 12
+    },
+    {
+      "slug": "lendmo",
+      "name": "Lendmo (lendmo.ru)",
+      "events": 12
+    },
+    {
+      "slug": "valentinka-su",
+      "name": "Valentinka.su",
+      "events": 12
+    },
+    {
+      "slug": "uvt-aero",
+      "name": "ЮВТ АЭРО",
+      "events": 12
+    },
+    {
+      "slug": "sfera",
+      "name": "Сфера",
+      "events": 12
+    },
+    {
+      "slug": "rosgosstrakh",
+      "name": "Росгосстрах",
+      "events": 12
+    },
+    {
+      "slug": "english-galaxy",
+      "name": "English Galaxy",
+      "events": 11
+    },
+    {
+      "slug": "ilovepdf",
+      "name": "iLovePDF",
+      "events": 11
+    },
+    {
+      "slug": "dobro-kassa",
+      "name": "Добро Касса",
+      "events": 11
+    },
+    {
+      "slug": "finansguide",
+      "name": "FinansGuide (finansguide.ru)",
+      "events": 11
+    },
+    {
+      "slug": "theatre-of-nations",
+      "name": "Театр Наций",
+      "events": 11
+    },
+    {
+      "slug": "matricaonline",
+      "name": "MatricaOnline",
+      "events": 11
+    },
+    {
+      "slug": "vakhtangov-theatre",
+      "name": "Театр имени Евгения Вахтангова",
+      "events": 11
+    },
+    {
+      "slug": "aipic",
+      "name": "Aipic",
+      "events": 11
+    },
+    {
+      "slug": "buddy-ai",
+      "name": "Buddy.ai",
+      "events": 11
+    },
+    {
+      "slug": "songhit",
+      "name": "SongHit",
+      "events": 11
+    },
+    {
+      "slug": "tsifral-servis",
+      "name": "Цифрал-Сервис",
+      "events": 11
+    },
+    {
+      "slug": "infozaym",
+      "name": "Infozaym (infozaym.com)",
+      "events": 11
+    },
+    {
+      "slug": "lesta-games",
+      "name": "Lesta Games (Мир Танков)",
+      "events": 11
+    },
+    {
+      "slug": "trackerbox",
+      "name": "Tracker Box",
+      "events": 11
+    },
+    {
+      "slug": "yandex-dvizh",
+      "name": "Яндекс Движ",
+      "events": 11
+    },
+    {
+      "slug": "ctc-podpiska",
+      "name": "Подписка СТС",
+      "events": 11
+    },
+    {
+      "slug": "textohelp",
+      "name": "TextoHelp",
+      "events": 10
+    },
+    {
+      "slug": "alfa-travel",
+      "name": "Альфа‑Тревел",
+      "events": 10
+    },
+    {
+      "slug": "okko",
+      "name": "Okko",
+      "events": 10
+    },
+    {
+      "slug": "qtickets",
+      "name": "Qtickets",
+      "events": 10
+    },
+    {
+      "slug": "muza",
+      "name": "Муза",
+      "events": 10
+    },
+    {
+      "slug": "muzei-moskovskogo-kremlya-oruzheynaya-palata",
+      "name": "Музеи Московского Кремля — Оружейная палата",
+      "events": 10
+    },
+    {
+      "slug": "vamrublik",
+      "name": "Вамрублик (Vamrublik)",
+      "events": 10
+    },
+    {
+      "slug": "neurosphere",
+      "name": "Neurosphere",
+      "events": 10
+    },
+    {
+      "slug": "yandex-afisha",
+      "name": "Яндекс Афиша",
+      "events": 10
+    },
+    {
+      "slug": "recrea",
+      "name": "ReCrea",
+      "events": 10
+    },
+    {
+      "slug": "dragon-family",
+      "name": "Dragon Family",
+      "events": 10
+    },
+    {
+      "slug": "chizhik",
+      "name": "Чижик",
+      "events": 10
+    },
+    {
+      "slug": "zayloan",
+      "name": "Зайлоан (zayloan.ru)",
+      "events": 10
+    },
+    {
+      "slug": "mail-space",
+      "name": "Mail Space",
+      "events": 10
+    },
+    {
+      "slug": "flex",
+      "name": "FLEX",
+      "events": 10
+    },
+    {
+      "slug": "antiperekup",
+      "name": "Антиперекуп",
+      "events": 10
+    },
+    {
+      "slug": "podeli",
+      "name": "Подели",
+      "events": 10
+    },
+    {
+      "slug": "mo-meditation",
+      "name": "Мо: Медитация и сон",
+      "events": 9
+    },
+    {
+      "slug": "aiboost-space",
+      "name": "AI Boost",
+      "events": 9
+    },
+    {
+      "slug": "sogaz",
+      "name": "СОГАЗ",
+      "events": 9
+    },
+    {
+      "slug": "kelogpt",
+      "name": "KeloGPT",
+      "events": 9
+    },
+    {
+      "slug": "black-russia",
+      "name": "BLACK RUSSIA",
+      "events": 9
+    },
+    {
+      "slug": "nova-gpt",
+      "name": "Nova GPT",
+      "events": 9
+    },
+    {
+      "slug": "befree",
+      "name": "Befree",
+      "events": 9
+    },
+    {
+      "slug": "24tv",
+      "name": "24ТВ",
+      "events": 9
+    },
+    {
+      "slug": "c-credit",
+      "name": "C-Credit",
+      "events": 8
+    },
+    {
+      "slug": "prodoktorov",
+      "name": "ПроДокторов",
+      "events": 8
+    },
+    {
+      "slug": "trackstatus",
+      "name": "TrackStatus",
+      "events": 8
+    },
+    {
+      "slug": "chiken-pitstsa",
+      "name": "Чикен Пицца",
+      "events": 8
+    },
+    {
+      "slug": "dazor",
+      "name": "DaZor",
+      "events": 8
+    },
+    {
+      "slug": "neirochat",
+      "name": "Neirochat",
+      "events": 8
+    },
+    {
+      "slug": "transportnaya-karta-omka",
+      "name": "Транспортная карта «ОМКА»",
+      "events": 8
+    },
+    {
+      "slug": "genvia-chat",
+      "name": "GENVIA",
+      "events": 8
+    },
+    {
+      "slug": "resumeria",
+      "name": "Resumeria",
+      "events": 8
+    },
+    {
+      "slug": "heliks",
+      "name": "Хеликс",
+      "events": 8
+    },
+    {
+      "slug": "finsokol",
+      "name": "Finsokol (Финсокол)",
+      "events": 8
+    },
+    {
+      "slug": "airbrush",
+      "name": "Airbrush",
+      "events": 8
+    },
+    {
+      "slug": "discountor",
+      "name": "Discountor (discountor.ru)",
+      "events": 7
+    },
+    {
+      "slug": "ecru",
+      "name": "ECRU",
+      "events": 7
+    },
+    {
+      "slug": "gptguru",
+      "name": "Guru.AI (gptguru.ru)",
+      "events": 7
+    },
+    {
+      "slug": "zolla",
+      "name": "Zolla",
+      "events": 7
+    },
+    {
+      "slug": "cybermind",
+      "name": "CyberMind",
+      "events": 7
+    },
+    {
+      "slug": "letual",
+      "name": "ЛЭТУАЛЬ",
+      "events": 7
+    },
+    {
+      "slug": "kurort-ust-kachka",
+      "name": "Курорт «Усть-Качка»",
+      "events": 7
+    },
+    {
+      "slug": "dns-shop",
+      "name": "DNS",
+      "events": 7
+    },
+    {
+      "slug": "tricolor-tv",
+      "name": "Триколор",
+      "events": 7
+    },
+    {
+      "slug": "ebidoebi",
+      "name": "Ёбидоёби",
+      "events": 7
+    },
+    {
+      "slug": "intickets",
+      "name": "Intickets",
+      "events": 7
+    },
+    {
+      "slug": "findmykids",
+      "name": "Findmykids (Где мои дети)",
+      "events": 7
+    },
+    {
+      "slug": "fitness-online",
+      "name": "Фитнес Онлайн",
+      "events": 7
+    },
+    {
+      "slug": "beeline-books",
+      "name": "книги билайн",
+      "events": 7
+    },
+    {
+      "slug": "bright-fit",
+      "name": "Bright Fit",
+      "events": 7
+    },
+    {
+      "slug": "creditpanda",
+      "name": "CreditPanda",
+      "events": 7
+    },
+    {
+      "slug": "moskovskiy-tsirk-nikulina-na-tsvetnom-bulvare",
+      "name": "Московский цирк Никулина на Цветном бульваре",
+      "events": 7
+    },
+    {
+      "slug": "astro-sky",
+      "name": "Astro Sky",
+      "events": 7
+    },
+    {
+      "slug": "playerok",
+      "name": "Playerok",
+      "events": 7
+    },
+    {
+      "slug": "hulu",
+      "name": "Hulu",
+      "events": 6
+    },
+    {
+      "slug": "ggsel",
+      "name": "GGSel",
+      "events": 6
+    },
+    {
+      "slug": "sberprime",
+      "name": "СберПрайм",
+      "events": 6
+    },
+    {
+      "slug": "pixgpt",
+      "name": "PixGPT",
+      "events": 6
+    },
+    {
+      "slug": "edifier",
+      "name": "Edifier",
+      "events": 6
+    },
+    {
+      "slug": "whoop",
+      "name": "WHOOP",
+      "events": 6
+    },
+    {
+      "slug": "foxai",
+      "name": "FoxAI",
+      "events": 6
+    },
+    {
+      "slug": "azs-rosneft",
+      "name": "АЗС «Роснефть»",
+      "events": 6
+    },
+    {
+      "slug": "mts-dopolnitelnye-internet-pakety-avtoprodlenie-data",
+      "name": "МТС — дополнительные интернет-пакеты («Автопродление DATA»)",
+      "events": 6
+    },
+    {
+      "slug": "wachanga",
+      "name": "Wachanga",
+      "events": 6
+    },
+    {
+      "slug": "ros-bilet",
+      "name": "Рос-Билет",
+      "events": 6
+    },
+    {
+      "slug": "teamo",
+      "name": "Teamo",
+      "events": 6
+    },
+    {
+      "slug": "dayvinchik",
+      "name": "Леонардо Дайвинчик",
+      "events": 6
+    },
+    {
+      "slug": "zaim-u-petrovicha",
+      "name": "Займы у Петровича (petrovich.credit)",
+      "events": 6
+    },
+    {
+      "slug": "yuvelirochka",
+      "name": "Ювелирочка",
+      "events": 6
+    },
+    {
+      "slug": "imo",
+      "name": "imo",
+      "events": 6
+    },
+    {
+      "slug": "hh-ru",
+      "name": "hh.ru",
+      "events": 6
+    },
+    {
+      "slug": "yandex-lavka",
+      "name": "Яндекс Лавка",
+      "events": 6
+    },
+    {
+      "slug": "sestritsa",
+      "name": "Сестрица",
+      "events": 6
+    },
+    {
+      "slug": "yandeks-eda",
+      "name": "Яндекс Еда",
+      "events": 6
+    },
+    {
+      "slug": "avtoface",
+      "name": "AvtoFace (АвтоФейс)",
+      "events": 5
+    },
+    {
+      "slug": "use-ai",
+      "name": "Use AI",
+      "events": 5
+    },
+    {
+      "slug": "amediateka",
+      "name": "Амедиатека",
+      "events": 5
+    },
+    {
+      "slug": "gloria-jeans",
+      "name": "Gloria Jeans",
+      "events": 5
+    },
+    {
+      "slug": "loanilo",
+      "name": "Loanilo (loanilo.ru)",
+      "events": 5
+    },
+    {
+      "slug": "grand-service-express",
+      "name": "Гранд Сервис Экспресс",
+      "events": 5
+    },
+    {
+      "slug": "infoflot",
+      "name": "Инфофлот",
+      "events": 5
+    },
+    {
+      "slug": "burger-king",
+      "name": "Бургер Кинг",
+      "events": 5
+    },
+    {
+      "slug": "aicraft-club",
+      "name": "AI Craft",
+      "events": 5
+    },
+    {
+      "slug": "studyai-ru",
+      "name": "StudyAI (studyai.ru)",
+      "events": 5
+    },
+    {
+      "slug": "syntx-ai",
+      "name": "SYNTX.AI",
+      "events": 5
+    },
+    {
+      "slug": "marusya",
+      "name": "Маруся",
+      "events": 5
+    },
+    {
+      "slug": "plati-market",
+      "name": "Plati.Market",
+      "events": 5
+    },
+    {
+      "slug": "megotel",
+      "name": "MEGOTEL",
+      "events": 5
+    },
+    {
+      "slug": "mimolet",
+      "name": "Mimolet (mimolet.ru)",
+      "events": 5
+    },
+    {
+      "slug": "donationalerts",
+      "name": "DonationAlerts",
+      "events": 5
+    },
+    {
+      "slug": "testogram",
+      "name": "Testogram",
+      "events": 5
+    },
+    {
+      "slug": "gigachat",
+      "name": "GigaChat",
+      "events": 5
+    },
+    {
+      "slug": "jok-ai",
+      "name": "Jok AI",
+      "events": 5
+    },
+    {
+      "slug": "kidsup",
+      "name": "KidsUp",
+      "events": 5
+    },
+    {
+      "slug": "telekanal-spas",
+      "name": "Телеканал «СПАС»",
+      "events": 5
+    },
+    {
+      "slug": "finnis",
+      "name": "Finnis (Финнис)",
+      "events": 5
+    },
+    {
+      "slug": "natscredit",
+      "name": "Натс Кредит (NatsCredit)",
+      "events": 5
+    },
+    {
+      "slug": "moskovskiy-transport",
+      "name": "Московский транспорт",
+      "events": 5
+    },
+    {
+      "slug": "rezume-info",
+      "name": "Резюме Инфо",
+      "events": 5
+    },
+    {
+      "slug": "lichi",
+      "name": "LICHI",
+      "events": 5
+    },
+    {
+      "slug": "yandex-drive",
+      "name": "Яндекс Драйв",
+      "events": 5
+    },
+    {
+      "slug": "mkk-delfa",
+      "name": "МКК Дельфа (Кредитка)",
+      "events": 5
+    },
+    {
+      "slug": "yuteka",
+      "name": "Ютека",
+      "events": 5
+    },
+    {
+      "slug": "beri-zaryad",
+      "name": "Бери Заряд",
+      "events": 4
+    },
+    {
+      "slug": "ai-bro",
+      "name": "AI Bro",
+      "events": 4
+    },
+    {
+      "slug": "space-travel",
+      "name": "Space Travel",
+      "events": 4
+    },
+    {
+      "slug": "slygen",
+      "name": "SlyGen",
+      "events": 4
+    },
+    {
+      "slug": "calcularshop",
+      "name": "CalcularShop",
+      "events": 4
+    },
+    {
+      "slug": "dozponline",
+      "name": "DozpOnline",
+      "events": 4
+    },
+    {
+      "slug": "craftpic",
+      "name": "CraftPic",
+      "events": 4
+    },
+    {
+      "slug": "imageni",
+      "name": "IMAGENI",
+      "events": 4
+    },
+    {
+      "slug": "datadengi",
+      "name": "DataDengi",
+      "events": 4
+    },
+    {
+      "slug": "lensovet-theatre",
+      "name": "Театр имени Ленсовета",
+      "events": 4
+    },
+    {
+      "slug": "dom-obuvi-tofa",
+      "name": "Дом обуви «ТОФА»",
+      "events": 4
+    },
+    {
+      "slug": "ekasa",
+      "name": "RСredit (ekasa.ru)",
+      "events": 4
+    },
+    {
+      "slug": "facebox-ai",
+      "name": "Facebox AI",
+      "events": 4
+    },
+    {
+      "slug": "telekarta-tv",
+      "name": "Телекарта",
+      "events": 4
+    },
+    {
+      "slug": "novosibirskiy-akademicheskiy-teatr-opery-i-baleta-novat",
+      "name": "Новосибирский академический театр оперы и балета (НОВАТ)",
+      "events": 4
+    },
+    {
+      "slug": "ranepa",
+      "name": "РАНХиГС",
+      "events": 4
+    },
+    {
+      "slug": "fix-price",
+      "name": "Fix Price (Фикс Прайс / Подписка Фикс+)",
+      "events": 4
+    },
+    {
+      "slug": "cyberzaym",
+      "name": "Cyberzaym (cyberzaym.ru)",
+      "events": 4
+    },
+    {
+      "slug": "podruzhka",
+      "name": "Подружка",
+      "events": 4
+    },
+    {
+      "slug": "apteka-ozerki",
+      "name": "Аптека Озерки",
+      "events": 4
+    },
+    {
+      "slug": "gorgrad",
+      "name": "Gorgrad",
+      "events": 4
+    },
+    {
+      "slug": "klinika-ekaterininskaya",
+      "name": "Клиника Екатерининская",
+      "events": 4
+    },
+    {
+      "slug": "yandeks-igry",
+      "name": "Яндекс Игры",
+      "events": 4
+    },
+    {
+      "slug": "cruclub",
+      "name": "CRUCLUB",
+      "events": 4
+    },
+    {
+      "slug": "ufanet",
+      "name": "Уфанет",
+      "events": 4
+    },
+    {
+      "slug": "xfit",
+      "name": "XFIT",
+      "events": 4
+    },
+    {
+      "slug": "biletix",
+      "name": "Biletix",
+      "events": 4
+    },
+    {
+      "slug": "volkov-theatre",
+      "name": "Театр драмы имени Фёдора Волкова",
+      "events": 4
+    },
+    {
+      "slug": "fotostrana",
+      "name": "Фотострана",
+      "events": 4
+    },
+    {
+      "slug": "ladada-english",
+      "name": "Ladada English",
+      "events": 4
+    },
+    {
+      "slug": "moneykite",
+      "name": "МаниКит",
+      "events": 4
+    },
+    {
+      "slug": "tokio-city",
+      "name": "ТОКИО-CITY",
+      "events": 4
+    },
+    {
+      "slug": "likemoney",
+      "name": "Лайк Мани (LikeMoney)",
+      "events": 4
+    },
+    {
+      "slug": "midjourney",
+      "name": "Midjourney",
+      "events": 4
+    },
+    {
+      "slug": "sitikard",
+      "name": "Ситикард",
+      "events": 4
+    },
+    {
+      "slug": "blume",
+      "name": "Blume",
+      "events": 4
+    },
+    {
+      "slug": "getcontact",
+      "name": "Getcontact",
+      "events": 4
+    },
+    {
+      "slug": "tatarskiy-gosudarstvennyy-teatr-dramy-i-komedii-imeni-karima-tinchurina",
+      "name": "Татарский государственный театр драмы и комедии имени Карима Тинчурина",
+      "events": 3
+    },
+    {
+      "slug": "shredybot",
+      "name": "ШРЕДИ (ShredyBot)",
+      "events": 3
+    },
+    {
+      "slug": "zaymator",
+      "name": "Zaymator (zaymator.ru)",
+      "events": 3
+    },
+    {
+      "slug": "mary-ai-psychologist",
+      "name": "Mary AI Psychologist",
+      "events": 3
+    },
+    {
+      "slug": "knokey",
+      "name": "Knokey",
+      "events": 3
+    },
+    {
+      "slug": "lampa-cub",
+      "name": "Lampa / CUB Premium",
+      "events": 3
+    },
+    {
+      "slug": "rostelekom-klyuch",
+      "name": "Ростелеком Ключ",
+      "events": 3
+    },
+    {
+      "slug": "ekvazaym",
+      "name": "Эквазайм",
+      "events": 3
+    },
+    {
+      "slug": "simpler",
+      "name": "Simpler",
+      "events": 3
+    },
+    {
+      "slug": "creatorry",
+      "name": "Creatorry",
+      "events": 3
+    },
+    {
+      "slug": "apteka-stolichki",
+      "name": "Аптека «Столички»",
+      "events": 3
+    },
+    {
+      "slug": "vashketoplan",
+      "name": "Ваш Кетоплан",
+      "events": 3
+    },
+    {
+      "slug": "yookassa",
+      "name": "ЮKassa",
+      "events": 3
+    },
+    {
+      "slug": "vk-donut",
+      "name": "VK Donut (ВК Донат)",
+      "events": 3
+    },
+    {
+      "slug": "muzykalnyy-teatr-gelikon-opera",
+      "name": "Музыкальный театр «Геликон-опера»",
+      "events": 3
+    },
+    {
+      "slug": "chetyre-lapy",
+      "name": "Четыре Лапы",
+      "events": 3
+    },
+    {
+      "slug": "medsi",
+      "name": "МЕДСИ",
+      "events": 3
+    },
+    {
+      "slug": "zaymigo",
+      "name": "Займиго",
+      "events": 3
+    },
+    {
+      "slug": "zipzaim",
+      "name": "Зипзайм",
+      "events": 3
+    },
+    {
+      "slug": "vidadim",
+      "name": "Выдадим (vidadim.ru)",
+      "events": 3
+    },
+    {
+      "slug": "timekettle",
+      "name": "Timekettle",
+      "events": 3
+    },
+    {
+      "slug": "88date",
+      "name": "88date",
+      "events": 3
+    },
+    {
+      "slug": "russian-army-theatre",
+      "name": "Театр Российской Армии",
+      "events": 3
+    },
+    {
+      "slug": "credima",
+      "name": "Credima",
+      "events": 3
+    },
+    {
+      "slug": "coolzaem",
+      "name": "Coolzaem",
+      "events": 3
+    },
+    {
+      "slug": "dolyame",
+      "name": "Долями",
+      "events": 3
+    },
+    {
+      "slug": "gym-gym",
+      "name": "GYM-GYM",
+      "events": 3
+    },
+    {
+      "slug": "rezumeto",
+      "name": "Rezumeto.ru",
+      "events": 3
+    },
+    {
+      "slug": "kid-security",
+      "name": "Kid Security",
+      "events": 3
+    },
+    {
+      "slug": "hitsi-ru",
+      "name": "Hitsi.ru (Волжский Экспресс)",
+      "events": 3
+    },
+    {
+      "slug": "m-reason",
+      "name": "M.REASON",
+      "events": 3
+    },
+    {
+      "slug": "rendez-vous",
+      "name": "Rendez-Vous",
+      "events": 3
+    },
+    {
+      "slug": "uchi-ru",
+      "name": "Учи.ру",
+      "events": 3
+    },
+    {
+      "slug": "dom-ru",
+      "name": "Дом.ру",
+      "events": 3
+    },
+    {
+      "slug": "elementaree",
+      "name": "Elementaree",
+      "events": 3
+    },
+    {
+      "slug": "moskovskiy-dramaticheskiy-teatr-imeni-n-v-gogolya",
+      "name": "Московский драматический театр имени Н. В. Гоголя",
+      "events": 3
+    },
+    {
+      "slug": "movix",
+      "name": "Movix (Дом.ру)",
+      "events": 3
+    },
+    {
+      "slug": "checkyour-name",
+      "name": "CheckYour.name",
+      "events": 3
+    },
+    {
+      "slug": "coomeet",
+      "name": "CooMeet",
+      "events": 3
+    },
+    {
+      "slug": "bashavtotrans",
+      "name": "Башавтотранс",
+      "events": 3
+    },
+    {
+      "slug": "game-course",
+      "name": "GameCourse",
+      "events": 3
+    },
+    {
+      "slug": "yourtunes",
+      "name": "YourTunes",
+      "events": 3
+    },
+    {
+      "slug": "mts-zashchitnik",
+      "name": "МТС Защитник (Защитник+)",
+      "events": 3
+    },
+    {
+      "slug": "kvantastika",
+      "name": "Квантастика",
+      "events": 3
+    },
+    {
+      "slug": "pure",
+      "name": "Pure",
+      "events": 3
+    },
+    {
+      "slug": "lingualeo",
+      "name": "Lingualeo",
+      "events": 3
+    },
+    {
+      "slug": "dnevnik-pro",
+      "name": "Дневник.ру ПРО",
+      "events": 3
+    },
+    {
+      "slug": "rayffayzen-bank",
+      "name": "Райффайзен Банк",
+      "events": 2
+    },
+    {
+      "slug": "mikhailovsky-theatre",
+      "name": "Михайловский театр",
+      "events": 2
+    },
+    {
+      "slug": "glav-zaim",
+      "name": "ГлавЗайм (glav-zaim.ru)",
+      "events": 2
+    },
+    {
+      "slug": "aimy-chat",
+      "name": "aimy.chat",
+      "events": 2
+    },
+    {
+      "slug": "movavi",
+      "name": "Movavi",
+      "events": 2
+    },
+    {
+      "slug": "tvil",
+      "name": "ТВИЛ",
+      "events": 2
+    },
+    {
+      "slug": "slidepix",
+      "name": "SlidePix",
+      "events": 2
+    },
+    {
+      "slug": "dzen",
+      "name": "Дзен",
+      "events": 2
+    },
+    {
+      "slug": "ermolova-theatre",
+      "name": "Театр Ермоловой",
+      "events": 2
+    },
+    {
+      "slug": "halva-desyatka",
+      "name": "Халва.Десятка",
+      "events": 2
+    },
+    {
+      "slug": "let-s-fly",
+      "name": "Let’s Fly",
+      "events": 2
+    },
+    {
+      "slug": "centrum-air",
+      "name": "Centrum Air",
+      "events": 2
+    },
+    {
+      "slug": "minnfin",
+      "name": "Minnfin.ru (ФАКТОР 2026)",
+      "events": 2
+    },
+    {
+      "slug": "fotor",
+      "name": "Fotor",
+      "events": 2
+    },
+    {
+      "slug": "new-yorker",
+      "name": "NEW YORKER",
+      "events": 2
+    },
+    {
+      "slug": "zetta-strahovanie",
+      "name": "Зетта Страхование",
+      "events": 2
+    },
+    {
+      "slug": "rshb",
+      "name": "Россельхозбанк",
+      "events": 2
+    },
+    {
+      "slug": "litres-subscription",
+      "name": "Литрес Подписка",
+      "events": 2
+    },
+    {
+      "slug": "icsee",
+      "name": "iCSee",
+      "events": 2
+    },
+    {
+      "slug": "onlinetours",
+      "name": "Onlinetours",
+      "events": 2
+    },
+    {
+      "slug": "abbyy-finereader-pdf",
+      "name": "ABBYY FineReader PDF",
+      "events": 2
+    },
+    {
+      "slug": "yandex-360",
+      "name": "Яндекс 360",
+      "events": 2
+    },
+    {
+      "slug": "semeynyy-chemodan",
+      "name": "Семейный Чемодан",
+      "events": 2
+    },
+    {
+      "slug": "apteka-uralochka",
+      "name": "Аптека «Уралочка»",
+      "events": 2
+    },
+    {
+      "slug": "intimissimi",
+      "name": "Intimissimi",
+      "events": 2
+    },
+    {
+      "slug": "professional-zaim",
+      "name": "Профессиональный займ / Zaim Pro",
+      "events": 2
+    },
+    {
+      "slug": "opendiag-mobile",
+      "name": "OpenDiag Mobile",
+      "events": 2
+    },
+    {
+      "slug": "vzaemo",
+      "name": "Вам заём / Vzaemo",
+      "events": 2
+    },
+    {
+      "slug": "yuzhno-uralskiy-gosudarstvennyy-universitet-yuurgu",
+      "name": "Южно-Уральский государственный университет (ЮУрГУ)",
+      "events": 2
+    },
+    {
+      "slug": "klinika-fomina",
+      "name": "Клиника Фомина",
+      "events": 2
+    },
+    {
+      "slug": "klinika-klever-dzerzhinsk",
+      "name": "Клиника «Клевер» (Дзержинск)",
+      "events": 2
+    },
+    {
+      "slug": "rggu",
+      "name": "РГГУ",
+      "events": 2
+    },
+    {
+      "slug": "mts-fog-play",
+      "name": "МТС Fog Play",
+      "events": 2
+    },
+    {
+      "slug": "gemotest",
+      "name": "Гемотест",
+      "events": 2
+    },
+    {
+      "slug": "rabbit-intern",
+      "name": "rabbit intern",
+      "events": 2
+    },
+    {
+      "slug": "egeturbo",
+      "name": "Турбо ЕГЭ",
+      "events": 2
+    },
+    {
+      "slug": "faceit",
+      "name": "FACEIT",
+      "events": 2
+    },
+    {
+      "slug": "funpay",
+      "name": "FunPay",
+      "events": 2
+    },
+    {
+      "slug": "vinscan",
+      "name": "ВИНскан (Vinscan)",
+      "events": 2
+    },
+    {
+      "slug": "mpgu",
+      "name": "МПГУ",
+      "events": 2
+    },
+    {
+      "slug": "lane",
+      "name": "LANE",
+      "events": 2
+    },
+    {
+      "slug": "scanwill",
+      "name": "ScanWill",
+      "events": 2
+    },
+    {
+      "slug": "v380-cloud-storage",
+      "name": "V380 Cloud Storage",
+      "events": 2
+    },
+    {
+      "slug": "klinika-na-pirogova",
+      "name": "Клиника на Пирогова",
+      "events": 2
+    },
+    {
+      "slug": "cursor",
+      "name": "Cursor",
+      "events": 2
+    },
+    {
+      "slug": "crystal-flowers",
+      "name": "Crystal Flowers",
+      "events": 2
+    },
+    {
+      "slug": "premier",
+      "name": "PREMIER",
+      "events": 2
+    },
+    {
+      "slug": "workzilla",
+      "name": "Workzilla",
+      "events": 2
+    },
+    {
+      "slug": "world-class",
+      "name": "World Class",
+      "events": 2
+    },
+    {
+      "slug": "uniset-ai",
+      "name": "Uniset AI",
+      "events": 2
+    },
+    {
+      "slug": "antivirus-pro32",
+      "name": "Антивирус PRO32",
+      "events": 2
+    },
+    {
+      "slug": "supa",
+      "name": "SUPA",
+      "events": 2
+    },
+    {
+      "slug": "pek",
+      "name": "ПЭК",
+      "events": 2
+    },
+    {
+      "slug": "birch-sankt-peterburg",
+      "name": "Birch (Санкт-Петербург)",
+      "events": 2
+    },
+    {
+      "slug": "sanatoriy-uva",
+      "name": "Санаторий «Ува»",
+      "events": 2
+    },
+    {
+      "slug": "fincom-pro",
+      "name": "Fincom.pro (Финкомпани)",
+      "events": 2
+    },
+    {
+      "slug": "testometrika",
+      "name": "Testometrika (Тестометрика)",
+      "events": 2
+    },
+    {
+      "slug": "podbor-zayma-platno-1999rub",
+      "name": "Подбор займа",
+      "events": 2
+    },
+    {
+      "slug": "grow-food",
+      "name": "Grow Food",
+      "events": 2
+    },
+    {
+      "slug": "zaemix",
+      "name": "Zaemix (Ёжкин Займ)",
+      "events": 2
+    },
+    {
+      "slug": "gup-mosgortrans",
+      "name": "ГУП «Мосгортранс»",
+      "events": 2
+    },
+    {
+      "slug": "loanify",
+      "name": "Loanify.ru",
+      "events": 2
+    },
+    {
+      "slug": "ao-kpas-kubanpassazhiravtoservis",
+      "name": "АО «КПАС» (Кубаньпассажиравтосервис)",
+      "events": 2
+    },
+    {
+      "slug": "mucar",
+      "name": "MUCAR",
+      "events": 2
+    },
+    {
+      "slug": "moskino",
+      "name": "Москино",
+      "events": 2
+    },
+    {
+      "slug": "mikrorezerv",
+      "name": "Микрорезерв",
+      "events": 2
+    },
+    {
+      "slug": "skysmart",
+      "name": "Skysmart",
+      "events": 2
+    },
+    {
+      "slug": "yandex-neurolegal",
+      "name": "Яндекс Нейроюрист",
+      "events": 2
+    },
+    {
+      "slug": "myagkiy-kinoteatr",
+      "name": "Мягкий кинотеатр",
+      "events": 2
+    },
+    {
+      "slug": "petshop-ru",
+      "name": "Petshop.ru",
+      "events": 2
+    },
+    {
+      "slug": "the-byk",
+      "name": "THE БЫК",
+      "events": 2
+    },
+    {
+      "slug": "argumenty-nedeli",
+      "name": "Аргументы недели",
+      "events": 2
+    },
+    {
+      "slug": "yahonty",
+      "name": "Яхонты",
+      "events": 2
+    },
+    {
+      "slug": "usmall",
+      "name": "USmall",
+      "events": 2
+    },
+    {
+      "slug": "personica",
+      "name": "Персоника (Personica)",
+      "events": 2
+    },
+    {
+      "slug": "prosto-meditation",
+      "name": "Prosto: Медитация и Сон",
+      "events": 2
+    },
+    {
+      "slug": "maag",
+      "name": "MAAG",
+      "events": 2
+    },
+    {
+      "slug": "red-flag",
+      "name": "RED FLAG",
+      "events": 2
+    },
+    {
+      "slug": "duolingo",
+      "name": "Duolingo",
+      "events": 2
+    },
+    {
+      "slug": "sutochno-ru",
+      "name": "Суточно.ру",
+      "events": 2
+    },
+    {
+      "slug": "imoneys",
+      "name": "Айманис Кредит / iMoneys",
+      "events": 2
+    },
+    {
+      "slug": "ulybka-radugi",
+      "name": "Улыбка радуги",
+      "events": 2
+    },
+    {
+      "slug": "sberhealth",
+      "name": "СберЗдоровье",
+      "events": 2
+    },
+    {
+      "slug": "slider-ai",
+      "name": "Slider AI",
+      "events": 2
+    },
+    {
+      "slug": "detskie-derevni-sos",
+      "name": "Детские деревни SOS",
+      "events": 2
+    },
+    {
+      "slug": "gazeta-orakul",
+      "name": "Газета «Оракул»",
+      "events": 2
+    },
+    {
+      "slug": "rigla",
+      "name": "Ригла",
+      "events": 2
+    },
+    {
+      "slug": "moizum",
+      "name": "Moizum",
+      "events": 2
+    },
+    {
+      "slug": "litnet",
+      "name": "Литнет",
+      "events": 2
+    },
+    {
+      "slug": "ingosstrah",
+      "name": "Ингосстрах",
+      "events": 2
+    },
+    {
+      "slug": "fitmost",
+      "name": "FITMOST",
+      "events": 2
+    },
+    {
+      "slug": "kion-stroki",
+      "name": "КИОН Строки",
+      "events": 2
+    },
+    {
+      "slug": "obraztsov-puppet-theatre",
+      "name": "Театр кукол Образцова",
+      "events": 2
+    },
+    {
+      "slug": "u-ivanycha",
+      "name": "У Иваныча",
+      "events": 1
+    },
+    {
+      "slug": "malavto",
+      "name": "МалАвто",
+      "events": 1
+    },
+    {
+      "slug": "evroavto",
+      "name": "ЕвроАвто",
+      "events": 1
+    },
+    {
+      "slug": "transport-verhnevolzhya",
+      "name": "Транспорт Верхневолжья",
+      "events": 1
+    },
+    {
+      "slug": "finterra",
+      "name": "Финтерра",
+      "events": 1
+    },
+    {
+      "slug": "gostinichnyy-kompleks-yubileynyy",
+      "name": "Гостиничный комплекс «Юбилейный»",
+      "events": 1
+    },
+    {
+      "slug": "detalium",
+      "name": "Деталиум",
+      "events": 1
+    },
+    {
+      "slug": "platforma-ofd",
+      "name": "Платформа ОФД",
+      "events": 1
+    },
+    {
+      "slug": "bank-tsentr-invest",
+      "name": "Банк «Центр-инвест»",
+      "events": 1
+    },
+    {
+      "slug": "safefile",
+      "name": "SafeFile.ru",
+      "events": 1
+    },
+    {
+      "slug": "vk-play-live",
+      "name": "VK Видео Live",
+      "events": 1
+    },
+    {
+      "slug": "galereya-iskusstv-zuraba-tsereteli-rossiyskoy-akademii-hudozhestv",
+      "name": "Галерея искусств Зураба Церетели Российской академии художеств",
+      "events": 1
+    },
+    {
+      "slug": "memoai",
+      "name": "Memo AI",
+      "events": 1
+    },
+    {
+      "slug": "patephone",
+      "name": "Патефон",
+      "events": 1
+    },
+    {
+      "slug": "robokassa",
+      "name": "Robokassa",
+      "events": 1
+    },
+    {
+      "slug": "nef",
+      "name": "NEF",
+      "events": 1
+    },
+    {
+      "slug": "nmits-im-ak-e-n-meshalkina",
+      "name": "НМИЦ им. ак. Е.Н. Мешалкина",
+      "events": 1
+    },
+    {
+      "slug": "grand-otel-zhemchuzhina",
+      "name": "Гранд-отель «Жемчужина»",
+      "events": 1
+    },
+    {
+      "slug": "evroins",
+      "name": "ЕВРОИНС",
+      "events": 1
+    },
+    {
+      "slug": "rixos-hotels",
+      "name": "Rixos Hotels",
+      "events": 1
+    },
+    {
+      "slug": "enoto",
+      "name": "Enoto",
+      "events": 1
+    },
+    {
+      "slug": "zarubas",
+      "name": "Zarubas",
+      "events": 1
+    },
+    {
+      "slug": "polybuzz",
+      "name": "PolyBuzz",
+      "events": 1
+    },
+    {
+      "slug": "spa-otel-alsma",
+      "name": "SPA-отель «Алсма»",
+      "events": 1
+    },
+    {
+      "slug": "kaplife",
+      "name": "КАПИТАЛ LIFE",
+      "events": 1
+    },
+    {
+      "slug": "mtuci",
+      "name": "МТУСИ",
+      "events": 1
+    },
+    {
+      "slug": "ai-student",
+      "name": "AI Student (Student AI)",
+      "events": 1
+    },
+    {
+      "slug": "myiq",
+      "name": "MyIQ",
+      "events": 1
+    },
+    {
+      "slug": "love-republic",
+      "name": "LOVE REPUBLIC",
+      "events": 1
+    },
+    {
+      "slug": "sberdisk",
+      "name": "СберДиск",
+      "events": 1
+    },
+    {
+      "slug": "finprost",
+      "name": "Finprost (finprost.ru)",
+      "events": 1
+    },
+    {
+      "slug": "strelkacard",
+      "name": "Карта «Стрелка»",
+      "events": 1
+    },
+    {
+      "slug": "maly-theatre",
+      "name": "Малый театр",
+      "events": 1
+    },
+    {
+      "slug": "russkiy-muzey",
+      "name": "Русский музей",
+      "events": 1
+    },
+    {
+      "slug": "capcut",
+      "name": "CapCut",
+      "events": 1
+    },
+    {
+      "slug": "marusenka",
+      "name": "Marusenka",
+      "events": 1
+    },
+    {
+      "slug": "kassir-ru",
+      "name": "KASSIR.RU",
+      "events": 1
+    },
+    {
+      "slug": "otp-bank",
+      "name": "ОТП Банк",
+      "events": 1
+    },
+    {
+      "slug": "park-otel-i-spa-solnechnyy",
+      "name": "Парк отель и СПА «Солнечный»",
+      "events": 1
+    },
+    {
+      "slug": "planeta-zdorovya",
+      "name": "Планета Здоровья",
+      "events": 1
+    },
+    {
+      "slug": "nebusfinance",
+      "name": "Небус (nebusfinance.ru)",
+      "events": 1
+    },
+    {
+      "slug": "rudn",
+      "name": "РУДН",
+      "events": 1
+    },
+    {
+      "slug": "inshot",
+      "name": "InShot",
+      "events": 1
+    },
+    {
+      "slug": "aventin-servis",
+      "name": "Авентин Сервис",
+      "events": 1
+    },
+    {
+      "slug": "grinmani",
+      "name": "ГринМани",
+      "events": 1
+    },
+    {
+      "slug": "dotcredit",
+      "name": "ДотКредит",
+      "events": 1
+    },
+    {
+      "slug": "spicychat",
+      "name": "SpicyChat",
+      "events": 1
+    },
+    {
+      "slug": "orion-telecom",
+      "name": "Орион Телеком",
+      "events": 1
+    },
+    {
+      "slug": "sitidrayv",
+      "name": "Ситидрайв",
+      "events": 1
+    },
+    {
+      "slug": "mir-tankov",
+      "name": "Мир танков",
+      "events": 1
+    },
+    {
+      "slug": "antiplagiat",
+      "name": "Антиплагиат",
+      "events": 1
+    },
+    {
+      "slug": "mirazh-sinema",
+      "name": "Мираж Синема",
+      "events": 1
+    },
+    {
+      "slug": "youla",
+      "name": "Юла",
+      "events": 1
+    },
+    {
+      "slug": "qrget",
+      "name": "QRGET",
+      "events": 1
+    },
+    {
+      "slug": "yarche-internet-magazin",
+      "name": "Ярче! интернет-магазин",
+      "events": 1
+    },
+    {
+      "slug": "songly-gift",
+      "name": "Songly Gift",
+      "events": 1
+    },
+    {
+      "slug": "mrcred",
+      "name": "ОО Деньги!",
+      "events": 1
+    },
+    {
+      "slug": "exitlag",
+      "name": "ExitLag",
+      "events": 1
+    },
+    {
+      "slug": "alisa-ai",
+      "name": "Алиса AI",
+      "events": 1
+    },
+    {
+      "slug": "kuper",
+      "name": "Купер",
+      "events": 1
+    },
+    {
+      "slug": "neuroslide",
+      "name": "Нейрослайд",
+      "events": 1
+    },
+    {
+      "slug": "apteka-vita",
+      "name": "Аптека Вита",
+      "events": 1
+    },
+    {
+      "slug": "mts-oplata",
+      "name": "МТС Оплата",
+      "events": 1
+    },
+    {
+      "slug": "v-zaym",
+      "name": "В-Займ",
+      "events": 1
+    },
+    {
+      "slug": "reso-garantia",
+      "name": "РЕСО-Гарантия",
+      "events": 1
+    },
+    {
+      "slug": "tashir-pitstsa",
+      "name": "Ташир Пицца",
+      "events": 1
+    },
+    {
+      "slug": "boosteroid",
+      "name": "Boosteroid",
+      "events": 1
+    },
+    {
+      "slug": "dobro-credit",
+      "name": "Dobro Credit",
+      "events": 1
+    },
+    {
+      "slug": "weissgauff",
+      "name": "Weissgauff",
+      "events": 1
+    },
+    {
+      "slug": "bezaem",
+      "name": "Bezaem",
+      "events": 1
+    },
+    {
+      "slug": "muzey-russkogo-impressionizma",
+      "name": "Музей русского импрессионизма",
+      "events": 1
+    },
+    {
+      "slug": "bethoven",
+      "name": "Бетховен",
+      "events": 1
+    },
+    {
+      "slug": "milti",
+      "name": "МИЛТИ",
+      "events": 1
+    },
+    {
+      "slug": "meitu",
+      "name": "Meitu",
+      "events": 1
+    },
+    {
+      "slug": "niu-miet",
+      "name": "НИУ МИЭТ",
+      "events": 1
+    },
+    {
+      "slug": "gostinitsa-gamma-kompleks-izmaylovo",
+      "name": "Гостиница «Гамма» (комплекс «Измайлово»)",
+      "events": 1
+    },
+    {
+      "slug": "t2-mixx",
+      "name": "MiXX",
+      "events": 1
+    },
+    {
+      "slug": "koronazaim",
+      "name": "Koronazaim",
+      "events": 1
+    },
+    {
+      "slug": "rostelekom-licey",
+      "name": "Ростелеком Лицей",
+      "events": 1
+    },
+    {
+      "slug": "taganka-theatre",
+      "name": "Театр на Таганке",
+      "events": 1
+    },
+    {
+      "slug": "shtrafy-gibdd",
+      "name": "Штрафы ГИБДД (Мои Штрафы)",
+      "events": 1
+    },
+    {
+      "slug": "burda-style",
+      "name": "Burda Style",
+      "events": 1
+    },
+    {
+      "slug": "apteka-shah",
+      "name": "Аптека «Шах»",
+      "events": 1
+    },
+    {
+      "slug": "odnoklassniki",
+      "name": "Одноклассники",
+      "events": 1
+    },
+    {
+      "slug": "sheraton-skypoint-luxe",
+      "name": "Sheraton Skypoint Luxe",
+      "events": 1
+    },
+    {
+      "slug": "yasno",
+      "name": "Ясно",
+      "events": 1
+    },
+    {
+      "slug": "fishkazaim",
+      "name": "FishkaZaim / Без переплаты",
+      "events": 1
+    },
+    {
+      "slug": "piks-onlayn-kinoteatr",
+      "name": "Пикс: Онлайн кинотеатр",
+      "events": 1
+    },
+    {
+      "slug": "cashvsegda",
+      "name": "CashVsegda",
+      "events": 1
+    },
+    {
+      "slug": "morozilka",
+      "name": "Морозилка",
+      "events": 1
+    },
+    {
+      "slug": "fitil",
+      "name": "FITIL",
+      "events": 1
+    },
+    {
+      "slug": "gumroad",
+      "name": "Gumroad",
+      "events": 1
+    },
+    {
+      "slug": "energo-app",
+      "name": "EnerGO",
+      "events": 1
+    },
+    {
+      "slug": "bork",
+      "name": "BORK",
+      "events": 1
+    },
+    {
+      "slug": "ufs-travel",
+      "name": "UFS.Travel",
+      "events": 1
+    },
+    {
+      "slug": "tutu",
+      "name": "Туту",
+      "events": 1
+    },
+    {
+      "slug": "chang",
+      "name": "CHANG",
+      "events": 1
+    },
+    {
+      "slug": "best-dinner",
+      "name": "Best Dinner",
+      "events": 1
+    },
+    {
+      "slug": "asna",
+      "name": "АСНА",
+      "events": 1
+    },
+    {
+      "slug": "azimuth-airlines",
+      "name": "Азимут",
+      "events": 1
+    },
+    {
+      "slug": "t2x2-store",
+      "name": "T2x2 Store",
+      "events": 1
+    },
+    {
+      "slug": "delikateska",
+      "name": "Деликатеска",
+      "events": 1
+    },
+    {
+      "slug": "alfa-smart",
+      "name": "Альфа-Смарт",
+      "events": 1
+    },
+    {
+      "slug": "global-citizen",
+      "name": "Global Citizen",
+      "events": 1
+    },
+    {
+      "slug": "tsppk",
+      "name": "ЦППК",
+      "events": 1
+    },
+    {
+      "slug": "finuslugi",
+      "name": "Финуслуги",
+      "events": 1
+    },
+    {
+      "slug": "papa-dzhons",
+      "name": "Папа Джонс",
+      "events": 1
+    },
+    {
+      "slug": "o-stin",
+      "name": "O’STIN",
+      "events": 1
+    },
+    {
+      "slug": "zagorodnyy-otel-serebro",
+      "name": "Загородный отель «Серебро»",
+      "events": 1
+    },
+    {
+      "slug": "nashzaim",
+      "name": "NashZaim",
+      "events": 1
+    },
+    {
+      "slug": "dantser",
+      "name": "Данцер",
+      "events": 1
+    },
+    {
+      "slug": "kuhmeyster",
+      "name": "Кухмейстер",
+      "events": 1
+    },
+    {
+      "slug": "zanimach",
+      "name": "Zanimach",
+      "events": 1
+    },
+    {
+      "slug": "kwikpay",
+      "name": "KWIKPAY",
+      "events": 1
+    },
+    {
+      "slug": "tsvetopttorg",
+      "name": "Цветоптторг",
+      "events": 1
+    },
+    {
+      "slug": "belgorodskiy-gosudarstvennyy-akademicheskiy-dramaticheskiy-teatr-imeni-m-s-schepkina",
+      "name": "Белгородский государственный академический драматический театр имени М.С. Щепкина",
+      "events": 1
+    },
+    {
+      "slug": "gostinitsa-belarus-minsk",
+      "name": "Гостиница «Беларусь» (Минск)",
+      "events": 1
+    },
+    {
+      "slug": "citilab",
+      "name": "Ситилаб",
+      "events": 1
+    },
+    {
+      "slug": "apteka-ru",
+      "name": "Аптека.ру",
+      "events": 1
+    },
+    {
+      "slug": "teboil",
+      "name": "Teboil",
+      "events": 1
+    },
+    {
+      "slug": "otello",
+      "name": "Отелло",
+      "events": 1
+    },
+    {
+      "slug": "divano-ru",
+      "name": "Divano.ru",
+      "events": 1
+    },
+    {
+      "slug": "luxy",
+      "name": "Luxy",
+      "events": 1
+    },
+    {
+      "slug": "gamma",
+      "name": "Gamma",
+      "events": 1
+    },
+    {
+      "slug": "otel-rivera-kazan",
+      "name": "Отель «Ривьера» (Казань)",
+      "events": 1
+    },
+    {
+      "slug": "libreoffice",
+      "name": "LibreOffice",
+      "events": 1
+    },
+    {
+      "slug": "park-otel-areal",
+      "name": "Парк-отель «Ареал»",
+      "events": 1
+    },
+    {
+      "slug": "lovit",
+      "name": "Lovit",
+      "events": 1
+    },
+    {
+      "slug": "conso",
+      "name": "CONSO",
+      "events": 1
+    },
+    {
+      "slug": "yaklass",
+      "name": "ЯКласс",
+      "events": 1
+    },
+    {
+      "slug": "apteka-aprel",
+      "name": "Аптека Апрель",
+      "events": 1
+    },
+    {
+      "slug": "tyumenskiy-gosudarstvennyy-universitet-tyumgu",
+      "name": "Тюменский государственный университет (ТюмГУ)",
+      "events": 1
+    },
+    {
+      "slug": "geforce-now",
+      "name": "GeForce NOW",
+      "events": 1
+    },
+    {
+      "slug": "winelab",
+      "name": "ВинЛаб",
+      "events": 1
+    },
+    {
+      "slug": "yandex-travel",
+      "name": "Яндекс Путешествия",
+      "events": 1
+    },
+    {
+      "slug": "avg",
+      "name": "AVG",
+      "events": 1
+    },
+    {
+      "slug": "banando",
+      "name": "Banando",
+      "events": 1
+    },
+    {
+      "slug": "prodamus",
+      "name": "Prodamus",
+      "events": 1
+    },
+    {
+      "slug": "amazing-online",
+      "name": "AMAZING Online",
+      "events": 1
+    },
+    {
+      "slug": "skyzaim",
+      "name": "SkyZaim",
+      "events": 1
+    },
+    {
+      "slug": "medlayn-servis",
+      "name": "МедлайН-Сервис",
+      "events": 1
+    },
+    {
+      "slug": "get-petrol",
+      "name": "Get Petrol",
+      "events": 1
+    },
+    {
+      "slug": "pdf-xchange-editor",
+      "name": "PDF-XChange Editor",
+      "events": 1
+    },
+    {
+      "slug": "izap24",
+      "name": "iZap24",
+      "events": 1
+    },
+    {
+      "slug": "gabarit",
+      "name": "Габарит",
+      "events": 1
+    },
+    {
+      "slug": "storiko",
+      "name": "Storiko",
+      "events": 1
+    },
+    {
+      "slug": "gaijin",
+      "name": "Gaijin",
+      "events": 1
+    },
+    {
+      "slug": "lifezaim",
+      "name": "Займ Даром (lifezaim.com)",
+      "events": 1
+    },
+    {
+      "slug": "polzaru-internet-apteka",
+      "name": "POLZAru интернет-аптека",
+      "events": 1
+    },
+    {
+      "slug": "givemoney",
+      "name": "ГивМани / GiveMoney",
+      "events": 1
+    },
+    {
+      "slug": "alfastrakhovanie",
+      "name": "АльфаСтрахование",
+      "events": 1
+    },
+    {
+      "slug": "oplatagosuslug",
+      "name": "ОплатаГосуслуг (oplatagosuslug.ru)",
+      "events": 1
+    },
+    {
+      "slug": "vim-banks",
+      "name": "Vim Banks",
+      "events": 1
+    },
+    {
+      "slug": "hot-zaim",
+      "name": "ХотЗайм",
+      "events": 1
+    },
+    {
+      "slug": "sbermobile",
+      "name": "СберМобайл",
+      "events": 1
+    },
+    {
+      "slug": "hollyshop",
+      "name": "hollyshop",
+      "events": 1
+    },
+    {
+      "slug": "gulf-air",
+      "name": "Gulf Air",
+      "events": 1
+    },
+    {
+      "slug": "otel-oktyabrskaya",
+      "name": "Отель «Октябрьская»",
+      "events": 1
+    },
+    {
+      "slug": "chad-ai",
+      "name": "Chad AI",
+      "events": 1
+    },
+    {
+      "slug": "yunet-kommunikeyshn",
+      "name": "Юнет Коммуникейшн",
+      "events": 1
+    },
+    {
+      "slug": "azs-lukoyl",
+      "name": "АЗС ЛУКОЙЛ",
+      "events": 1
+    },
+    {
+      "slug": "sitilink",
+      "name": "Ситилинк",
+      "events": 1
+    },
+    {
+      "slug": "tsentralnyy-avtovokzal-goroda-ryazani",
+      "name": "Центральный автовокзал города Рязани",
+      "events": 1
+    },
+    {
+      "slug": "sanatoriy-yantarnyy-bereg",
+      "name": "Санаторий «Янтарный берег»",
+      "events": 1
+    },
+    {
+      "slug": "les-art-resort",
+      "name": "LES Art Resort",
+      "events": 1
+    },
+    {
+      "slug": "chatboom-ru",
+      "name": "ChatBOOM (Бот Максим / Бот Лена)",
+      "events": 1
+    },
+    {
+      "slug": "slavda",
+      "name": "Славда",
+      "events": 1
+    },
+    {
+      "slug": "volgofarm",
+      "name": "Волгофарм",
+      "events": 1
+    },
+    {
+      "slug": "grand-otel-spa-aristokrat",
+      "name": "Гранд Отель & SPA «Аристократъ»",
+      "events": 1
+    },
+    {
+      "slug": "grok",
+      "name": "Grok",
+      "events": 1
+    },
+    {
+      "slug": "clicktoid",
+      "name": "CLICKTOID",
+      "events": 1
+    },
+    {
+      "slug": "yandex-zapravki",
+      "name": "Яндекс Заправки",
+      "events": 1
+    },
+    {
+      "slug": "examka",
+      "name": "Examka.ai",
+      "events": 1
+    },
+    {
+      "slug": "set-veterinarnyh-klinik-belyy-klyk",
+      "name": "Сеть ветеринарных клиник «Белый Клык»",
+      "events": 1
+    },
+    {
+      "slug": "tanuki",
+      "name": "Тануки (TanukiFamily)",
+      "events": 1
+    },
+    {
+      "slug": "ist-klinika",
+      "name": "Ист Клиника",
+      "events": 1
+    },
+    {
+      "slug": "runway",
+      "name": "Runway",
+      "events": 1
+    },
+    {
+      "slug": "pixbot",
+      "name": "ПиксБот (PixBot.ru)",
+      "events": 1
+    },
+    {
+      "slug": "ecolines",
+      "name": "ECOLINES",
+      "events": 1
+    },
+    {
+      "slug": "ege-nalegke",
+      "name": "ЕГЭ Налегке",
+      "events": 1
+    },
+    {
+      "slug": "idol",
+      "name": "IDOL",
+      "events": 1
+    },
+    {
+      "slug": "csat",
+      "name": "Цезарь Сателлит",
+      "events": 1
+    },
+    {
+      "slug": "hotel-astoria",
+      "name": "Hotel Astoria",
+      "events": 1
+    },
+    {
+      "slug": "natsionalnyy-issledovatelskiy-universitet-vysshaya-shkola-ekonomiki",
+      "name": "Национальный исследовательский университет «Высшая школа экономики»",
+      "events": 1
+    },
+    {
+      "slug": "market-deliveri",
+      "name": "Маркет Деливери",
+      "events": 1
+    },
+    {
+      "slug": "mikro-zaym",
+      "name": "Mikro-zaym",
+      "events": 1
+    },
+    {
+      "slug": "tvigle",
+      "name": "Tvigle",
+      "events": 1
+    },
+    {
+      "slug": "ideacores",
+      "name": "IDEACORE",
+      "events": 1
+    }
+  ],
+  "category_views": [
+    {
+      "category": "ИИ-сервис",
+      "events": 10532,
+      "share_percent": 31.0
+    },
+    {
+      "category": "Развлечения и подписки",
+      "events": 7929,
+      "share_percent": 23.3
+    },
+    {
+      "category": "Проверки и геолокация",
+      "events": 5231,
+      "share_percent": 15.4
+    },
+    {
+      "category": "Онлайн-сервис",
+      "events": 3400,
+      "share_percent": 10.0
+    },
+    {
+      "category": "Знакомства",
+      "events": 2264,
+      "share_percent": 6.7
+    },
+    {
+      "category": "Образование",
+      "events": 1974,
+      "share_percent": 5.8
+    },
+    {
+      "category": "Саморазвитие и эзотерика",
+      "events": 959,
+      "share_percent": 2.8
+    },
+    {
+      "category": "Финансовый сервис",
+      "events": 896,
+      "share_percent": 2.6
+    },
+    {
+      "category": "Здоровье и фитнес",
+      "events": 434,
+      "share_percent": 1.3
+    },
+    {
+      "category": "Путешествия и транспорт",
+      "events": 161,
+      "share_percent": 0.5
+    },
+    {
+      "category": "Безопасность и антивирусы",
+      "events": 126,
+      "share_percent": 0.4
+    },
+    {
+      "category": "Магазин",
+      "events": 84,
+      "share_percent": 0.2
+    },
+    {
+      "category": "Сервис",
+      "events": 24,
+      "share_percent": 0.1
+    },
+    {
+      "category": "Еда и доставка",
+      "events": 1,
+      "share_percent": 0.0
+    }
+  ],
+  "corpus_snapshot": {
+    "as_of": "2026-12-27",
+    "verified_merchants": 3069,
+    "evidence_records": 14561,
+    "descriptor_enabled_merchants": 541,
+    "exact_descriptor_rules": 1365,
+    "regex_descriptor_rules": 0,
+    "merchants_with_typical_amounts": 877,
+    "merchants_with_noncanonical_aliases": 2407,
+    "recurring": {
+      "true": 1729,
+      "false": 253,
+      "unknown": 1087
+    },
+    "public_categories": {
+      "Онлайн-сервис": 869,
+      "Развлечения и подписки": 546,
+      "Финансовый сервис": 437,
+      "ИИ-сервис": 384,
+      "Проверки и геолокация": 177,
+      "Путешествия и транспорт": 159,
+      "Образование": 124,
+      "Здоровье и фитнес": 117,
+      "Саморазвитие и эзотерика": 98,
+      "Знакомства": 60,
+      "Магазин": 57,
+      "Сервис": 32,
+      "Еда и доставка": 8,
+      "Безопасность и антивирусы": 1
+    }
+  },
+  "typical_amount_reference": {
+    "as_of": "2026-12-27",
+    "merchants_with_typical_amounts": 877,
+    "documented_amount_values": 3026,
+    "recommended_statistical_unit": "one merchant, median of its documented typical amounts",
+    "representative_amount_rub": {
+      "median": 1250.0,
+      "p25": 510.0,
+      "p75": 2625.0,
+      "p90": 4919.999999999999,
+      "min": 1.0,
+      "max": 355500.0
+    },
+    "warning": "Source-backed typical amounts are orientation data, not observed user charges; corpus composition can be category-skewed."
+  },
+  "publication_thresholds": {
+    "named_merchant_min_events": 20,
+    "category_min_events": 50
+  },
+  "required_disclaimer": "Frequency reflects service-page views on WhatSpisali during the stated period. It does not represent complaints, actual charges, wrongdoing, customer count or market share and is affected by search visibility and WhatSpisali corpus coverage."
+}
